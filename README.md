@@ -1,0 +1,75 @@
+[![Recreational Mathematics by Manas Agarwal. A construction of 63 G pentacubes with twelve symmetries.](assets/cover.png)](solids/pentacubes/)
+
+# Recreational Mathematics
+
+**[Manas Agarwal](https://github.com/lostden)** · Primary contributor and maintainer<br>
+**[OpenAI Codex](https://github.com/codex)** · AI co-contributor
+
+Can 63 identical pieces make a solid with twelve symmetries if you can rotate the pieces but never turn one into its mirror image? The picture above is one answer. The five cubes of each G have the same colour. If you want to take it apart, [the coordinates](solids/pentacubes/symmetry-coordinates.csv) tell you exactly where every piece goes.
+
+I collect problems where a drawing, a short argument or a finite search can settle a question. I used OpenAI Codex to find constructions, develop proofs, write programs and run checks. Some notes give an exact answer. Others give a better example or a bound and explain what remains open.
+
+[Browse the results](#results) · [Run the checks](VERIFYING.md) · [Credits and citation](CREDITS.md) · [Download the collection](https://github.com/lostden/recreational-math/archive/refs/heads/main.zip)
+
+## Try a result
+
+With Python 3.10 or newer, run these commands from the repository root. No packages are needed.
+
+```sh
+python solids/pentacubes/symmetry-checks.py
+python boards/prime-queen/prime-queen-checks.py 11 11
+python verify.py
+```
+
+The first command checks the pieces and counts the symmetries. The second prints an 11 × 11 knight's tour on which one queen attacks **29 primes**, matching the upper bound. The third runs a short selection across the collection. [Verification notes](VERIFYING.md) explain which longer searches establish optimality and how to repeat them.
+
+## Results
+
+### Solids, tilings and colourings
+
+| Read the argument | What it establishes | Files |
+| --- | --- | --- |
+| [G pentacubes](solids/pentacubes/two-g-oddities.pdf) and [mixed solids](solids/pentacubes/pair-oddities-and-tilings.pdf) | Two 63-piece solids with 12 and 16 symmetries, fully symmetric mixed solids, and separate planar tiling exclusions | [Six constructions](solids/pentacubes/) |
+| [Common figures](tilings/common-figures/) | For 1,408 pairs of tiles, no nonempty finite figure admits both tilings | [Cases](tilings/common-figures/pairs.csv) |
+| [The cross and the bar](tilings/cross-and-bar/cross-and-bar.pdf) | A rectangle obstruction, a finite-width strip theorem and a counterexample in the half-plane for bars of length at least four | [Check](tilings/cross-and-bar/) |
+| [Isolated pentominoes](tilings/isolated-pentominoes/isolated-pentomino-rectangles.pdf) | 75 minima and 56 exclusions. V with isolated W remains open | [Placements and code](tilings/isolated-pentominoes/) |
+| [Isolated hexominoes](tilings/isolated-hexominoes/hexomino-pairs.pdf) | 240 exclusions, 49 proven minima and four further upper bounds | [Cases and code](tilings/isolated-hexominoes/) |
+| [Guide to Hexominoes](tilings/hexomino-guide/hexomino-guide.pdf) | A 20 × 21 Nebula rectangle, layer counts, strip results and several bounds | [Checks](tilings/hexomino-guide/) |
+| [Pentomino superforms](tilings/superforms/pentominoes.pdf) | Colourings, perimeter and open-piece minima. The four-colour minimum is unresolved | [Check](tilings/superforms/) |
+| [Strict tetromino colourings](tilings/tetrominoes/strict-tetrominoes.pdf) | Sixfold I, L, S and T replicas | [Check](tilings/tetrominoes/) |
+
+### Boards and mechanical puzzles
+
+| Read the argument | What it establishes | Files |
+| --- | --- | --- |
+| [Prime queen](boards/prime-queen/prime-queen.pdf) | Maxima of 29 on 11 × 11 and 32 on 12 × 12. The checker includes 572 tours | [Diagrams](boards/prime-queen/prime-queen-diagrams.pdf) · [Scores and code](boards/prime-queen/) |
+| [Non-intersecting knight tours](boards/knight-tours/knight-tours.pdf) | Quarter-turn questions for sides 12, 14 and 21 | [Paths and counts](boards/knight-tours/) |
+| [Chessboard dissections](boards/chessboard/chessboard-dissections.pdf) | Stepped cuts, four missing cells and two-domino placements | [Checks](boards/chessboard/) |
+| [Peg solitaire](boards/peg-solitaire/nine-by-nine.pdf) | A 32-jump loop ending at a5, an exclusion of 33 and a 31-move central game of unknown optimality | [Moves and check](boards/peg-solitaire/) |
+| [Interplay](puzzles/interplay/interplay.pdf) | A minimum mutual lockout of 34 pieces | [Blockers and check](puzzles/interplay/) |
+| [Gent's Game](puzzles/dominoes/dominoes.pdf) | Extremes for unique pairs and repeated dominoes. The minimum frequency product remains open | [Check](puzzles/dominoes/) |
+| [Vee-21 colours](puzzles/vee-21/vee-21.pdf) and [locks](puzzles/vee-21/locked-vees.pdf) | Eight classes of three-colour arrangements and two locks under a rigid planar model | [Checks](puzzles/vee-21/) |
+| [Tantrix](puzzles/tantrix/loop-scores.pdf) | Loop maxima of 136 and 25. See [independent work on 136](https://github.com/renidrag/tantrix-136-proof) | [Checks](puzzles/tantrix/) |
+| [Disko](puzzles/disko/) | An exact 44-contact packing under explicit assumptions about the disc sizes | [Certificate](puzzles/disko/check.py) |
+
+### Numbers, grids and dissections
+
+| Read the argument | What it establishes | Files |
+| --- | --- | --- |
+| [Math Magic](math-magic/math-magic.pdf) · [Illustrated introduction](math-magic/small-math-problems.pdf) | A side-133 cube counterexample, digit grids, power grids and square tilings. The all-sevens and 4–7 existence questions remain open | [Proofs and data](math-magic/) |
+| [Palindromic multiples](numbers/world-of-numbers/palindromic-multiples.pdf) and [number patterns](numbers/world-of-numbers/number-patterns.pdf) | Five World of Numbers problems, including 362,880 multiplier witnesses | [Tables and checks](numbers/world-of-numbers/) |
+| [Quadratics and twin primes](numbers/twin-primes/cyf-41.pdf) · [Updated counts](numbers/twin-primes/cyf-41-update.pdf) | Explicit examples, including 12,837 distinct twin pairs in 100,000 inputs. These are lower bounds | [Trial division](numbers/twin-primes/) |
+| [Odd-digit triangular numbers](numbers/odd-triangular/) | Six examples in which both the index and the triangular number use exactly the five odd digits | [Check](numbers/odd-triangular/check.py) |
+| [Equal digit frequencies](numbers/digit-frequencies/) | 36 complete counts in powers and two explicitly restricted ranges | [Counts](numbers/digit-frequencies/counts.csv) |
+
+## Where the questions came from
+
+* **Solids and tilings** — [George Sicherman](https://sicherman.net/c5odd/c5cf6odd.html), [Giovanni Resta](https://www.iread.it/Poly/index_it.php), [Torsten Sillke](https://www.math.uni-bielefeld.de/~sillke/PROBLEMS/problem_x_i), [Andrew Bayly](https://andrewbayly.github.io/2025/05/08/isolated-hexomino-pair-rectangles.html), [Michael Keller](https://www.solitairelaboratory.com/hexomino/Hexomino.html), [Alexandre Muñiz](https://puzzlezapper.com/blog/2023/02/cell-colorings/) and [Peter Esser](https://www.polyforms.eu/bfcoloring/tetrominoes.html).
+* **Boards and puzzles** — [Mike Keith](https://www.cadaeic.net/primeq.htm), [Mayhematics](https://www.mayhematics.com/t/2nq.htm), [George Bell](https://www.gibell.net/pegsolitaire/9x9/9x9index.html), [Gent's Game](https://www.solitairelaboratory.com/puzzlelaboratory/DominoGG.html), [Gamepuzzles](https://gamepuzzles.com/3color.htm), [Jaap Scherphuis](https://www.jaapsch.net/puzzles/tantrix.htm) and [The Puzzle Museum](https://www.puzzlemuseum.com/month/picm13/2013-11-disko.htm).
+* **Numbers and grids** — [Erich Friedman's Math Magic](https://erich-friedman.github.io/mathmagic/0603.html), [World of Numbers](https://worldofnumbers.com/samedigits.htm) and [Shyam Sunder Gupta](https://shyamsundergupta.net/canyoufind.htm).
+
+## Credit and reuse
+
+Please cite **Manas Agarwal, with OpenAI Codex**, and link the result you used. [CREDITS.md](CREDITS.md) gives attribution details and links to public listings. Code uses the [MIT License](LICENSE). Original notes, figures and data use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+If you find a smaller construction or a mistake, please [open an issue](https://github.com/lostden/recreational-math/issues) with the problem, the specific claim and a way to reproduce it.

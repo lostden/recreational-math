@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+*.log
+numbers/digit-frequencies/direct-*.csv
+numbers/digit-frequencies/*.tsv
+numbers/world-of-numbers/rebuilt.csv
+numbers/world-of-numbers/regular.csv
+tilings/hexomino-guide/pair*.txt
+tilings/hexomino-guide/triple*.txt

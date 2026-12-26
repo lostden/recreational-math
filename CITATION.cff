@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite Manas Agarwal as the principal contributor and acknowledge OpenAI Codex as the AI co-contributor. Include the relevant folder and commit."
+title: "Recreational Mathematics"
+type: software
+authors:
+  - family-names: Agarwal
+    given-names: Manas
+    website: "https://github.com/lostden"
+  - name: "OpenAI Codex"
+    website: "https://github.com/codex"
+repository-code: "https://github.com/lostden/recreational-math"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - recreational mathematics
+  - polyominoes
+  - pentacubes
+  - combinatorics
+  - proof verification

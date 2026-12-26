@@ -1,0 +1,45 @@
+# Reproducing a result
+
+Start in the repository root. Use Python 3.10 or newer with assertions enabled. No package installation is needed for these commands. The last command also needs Node.js 18 or newer.
+
+```sh
+python verify.py
+python verify.py --extended
+python verify.py --extended --node
+```
+
+The short run executes nine checks. The last command runs 36, including the short selection. It takes several minutes on a typical desktop. A nonzero exit means a check failed. The script changes to each program's folder so it can find the corresponding data. You can also run any program directly from its own folder.
+
+## What a passing check means
+
+A **construction** is enough to prove existence. A tiling checker can read every piece and test its shape, placement, contacts and coverage. To show a **minimum** as well, a second argument has to exclude every smaller candidate. Some such arguments are on paper, some use separate exhaustive searches. A **bound** records just the direction that has been proved.
+
+The main runner is a convenient test of the examples and a selection of the proofs. It does not repeat every exhaustive search. Where a note still refers to an attachment with a `.txt` suffix, the corresponding source file here ends in `.py` or `.cs`. The folder names and file names are lower case except for a few C# listings. The two quadratics notes are chronological. Use [the update](numbers/twin-primes/cyf-41-update.pdf) for the latest counts.
+
+## Longer checks
+
+Run the examples below **inside the linked folder**. C# source files carry their own invocation instructions. PowerShell 7.4+ can compile a single listing in memory. For example, from [the chessboard folder](boards/chessboard/), run
+
+```powershell
+Add-Type -TypeDefinition (Get-Content -Raw ./four-holes.cs) -CompilerOptions '/optimize'
+[FourHoles]::new().Show("a3b3g3h3")
+[FourHoles]::new().Check()
+```
+
+A C# 12 console application on .NET 8 or newer also works. Add the individual listing to the project and use the indicated call from `Program.cs` in a Release build. Use a fresh working directory for searches that produce files. Some enumerations take hours.
+
+| Topic | How to go further |
+| --- | --- |
+| [Common figures](tilings/common-figures/) | `python check.py --all --jobs 4` replays all 1,408 exclusions. The two examples in the short run illustrate the two proof methods. |
+| [Interplay](puzzles/interplay/) | The default checks all supplied blockers and their combinations. In a separate environment, install `python-sat` with CaDiCaL 1.9.5 support and run `python interplay-checks.py --complete` to prove that the blocker list is complete. |
+| [Isolated hexominoes](tilings/isolated-hexominoes/) | `python hexomino-checks.py --minima 14 23` checks one ordered pair. Omit the two numbers for every minimum claim. The default checks constructions and exclusions. |
+| [Isolated pentominoes](tilings/isolated-pentominoes/) | `minimum-rectangles.cs` checks the lower bounds, with `[RectangleCheck]::Prove("TL")` for a single pair. The Python checker handles positive examples and obstructions. |
+| [Guide to Hexominoes](tilings/hexomino-guide/) | `nebula-check.cs` tests the narrow cases. `layer-counts.cs` generates the layer results. Use `python hexomino-guide-checks.py pair7.txt triple10.txt` to compare the outlines. |
+| [Knight tours](boards/knight-tours/) | `python knight-paths.py --count 12` enumerates quarter-turn circuits for side 12. See `knight-counts.cs` for larger counts. |
+| [Chessboard](boards/chessboard/) | `four-holes.cs` covers square and domino placements. `python triangle-checks.py --all` prints the stepped dissections. |
+| [Tantrix](puzzles/tantrix/) | `loop-bound.cs` and `face-count.cs` give two implementations for the edge bound. The Python program checks the three-loop case. |
+| [Math Magic](math-magic/README.txt) | `node verify.cjs` also searches the 31 grid maxima. The main runner supplies `--witnesses` for this part. The separate proof notes explain the bounds. |
+| [Equal digit frequencies](numbers/digit-frequencies/) | The Python script tests endpoints and consistency. The C# listings enumerate the root intervals. The two tables separate full counts and ranges. |
+| [World of Numbers](numbers/world-of-numbers/) | `python nine-verification.py` checks all 362,880 multipliers and both extremes. Rebuild with `nine-check.cs` followed by `python nine-verification.py --build regular.csv` to recompute the minima. Use `python palindrome-checks.py --rank 20` for the longer rank computation. |
+
+The proof in each PDF or Markdown note supplies the reasoning that connects these outputs to the question. Where a claim involves infinitely many cases, finite example checks serve as illustrations of that argument.
