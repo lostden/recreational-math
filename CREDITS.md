@@ -39,6 +39,13 @@ The two [same-handed G constructions](solids/pentacubes/two-g-oddities.pdf) acco
 * The second appears under [BBC2](https://sicherman.net/c5odd/c5kodd.html), [AE8](https://sicherman.net/c5odd/c5ae8odd.html), [BFF8](https://sicherman.net/c5odd/c5bff8odd.html), [EF6](https://sicherman.net/c5odd/c5fodd.html) and [EEE6](https://sicherman.net/c5odd/c5eee6odd.html).
 * The two [mixed constructions](solids/pentacubes/pair-oddities-and-tilings.pdf) are credited in the [4Q + 5X table](https://sicherman.net/c45odd2/) and the [G + X table](https://sicherman.net/c5odd2/). They use 69 and 91 pieces respectively.
 
+### George Sicherman · Planar tilings
+
+Sicherman's three December 27, 2026 updates credit Manas Agarwal and acknowledge assistance from OpenAI Codex.
+
+* [Isolated Pentomino Pair Rectangles](https://sicherman.net/n5rectpairsep/index.html) credits the V/I and T/L solutions, with 224 and 240 pieces respectively, and the impossibility proofs for all 56 entries marked ×. In each pair only the second shape is isolated. [Drawings, placements and minimum-size checks](tilings/isolated-pentominoes/).
+* [Rectangles with isolated trominoes](https://sicherman.net/n3iso-6rect2/index.html) and [L shapes with isolated trominoes](https://sicherman.net/n3iso6l/index.html) credit the exclusions for the same three hexominoes on each board type. See page 4 of the [proof](solids/pentacubes/pair-oddities-and-tilings.pdf) and the [corner checks](solids/pentacubes/tiling-checks.py).
+
 ## Other sources and priority
 
 The [index](README.md) links to the problems and the notes identify earlier work. Several entries recheck known examples or improve a bound. A proof here does not by itself establish priority, editorial acceptance or independent peer review.

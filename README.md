@@ -13,6 +13,8 @@ I collect problems where a drawing, a short argument or a finite search can sett
 
 ## Published contributions
 
+George Sicherman credits my [two minimum pentomino rectangles and 56 impossibility proofs](https://sicherman.net/n5rectpairsep/index.html). He also lists six exclusions involving isolated trominoes on [rectangles](https://sicherman.net/n3iso-6rect2/index.html) and [L-shaped boards](https://sicherman.net/n3iso6l/index.html). [Explore the two tilings and their checks](tilings/isolated-pentominoes/).
+
 In his [December 2026 update to *The Prime Queen Attacking Problem*](https://www.cadaeic.net/primeq.htm#:~:text=2026%20December%20Update), Mike Keith published four of my diagrams. On the 11 × 11 board the queen attacks **29** primes. On the 12 × 12 board it attacks **32**. Both scores reach the upper bound. [See all four boards and check the moves](boards/prime-queen/).
 
 These links go to the pages where the editors credit the work.
@@ -22,6 +24,7 @@ These links go to the pages where the editors credit the work.
 | Mike Keith · Cadaeic.net | [The Prime Queen Attacking Problem](https://www.cadaeic.net/primeq.htm) |
 | Erich Friedman · Math Magic | [Digit grids](https://erich-friedman.github.io/mathmagic/0603.html) · [Cube dissections](https://erich-friedman.github.io/mathmagic/0714.html) · [Power grids](https://erich-friedman.github.io/mathmagic/0611.html) · [Square tilings](https://erich-friedman.github.io/mathmagic/0520.html) |
 | George Sicherman · Mixed solids | [Q and X](https://sicherman.net/c45odd2/) · [G and X](https://sicherman.net/c5odd2/) |
+| George Sicherman · Planar tilings | [Isolated pentomino pairs](https://sicherman.net/n5rectpairsep/index.html) · [Trominoes in rectangles](https://sicherman.net/n3iso-6rect2/index.html) · [Trominoes in L shapes](https://sicherman.net/n3iso6l/index.html) |
 | George Sicherman · G pentacubes | [CF6](https://sicherman.net/c5odd/c5cf6odd.html) · [H12](https://sicherman.net/c5odd/c5h12odd.html) · [BBC2](https://sicherman.net/c5odd/c5kodd.html) · [AE8](https://sicherman.net/c5odd/c5ae8odd.html) · [BFF8](https://sicherman.net/c5odd/c5bff8odd.html) · [EF6](https://sicherman.net/c5odd/c5fodd.html) · [EEE6](https://sicherman.net/c5odd/c5eee6odd.html) |
 
 The seven symmetry listings come from [two 63-piece solids](solids/pentacubes/). [Credits and sources](CREDITS.md#published-contributions) describe what each editor included.

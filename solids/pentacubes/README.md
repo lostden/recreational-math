@@ -26,4 +26,8 @@ The first 63-piece solid covers [CF6](https://sicherman.net/c5odd/c5cf6odd.html)
 
 Sicherman also credits [4Q + 5X](https://sicherman.net/c45odd2/) and [G + X](https://sicherman.net/c5odd2/). The first table gives the QX figure's volume of 333 unit cubes. The second table gives the GX figure's count of 91 pentacubes.
 
-The related [isolated pentomino pairs in L shapes](https://sicherman.net/n5l2iso/index.html) question is covered in the second note.
+## Planar tilings in the same note
+
+Page 4 of [Two pair oddities and some impossible tilings](pair-oddities-and-tilings.pdf) shows why three hexominoes cannot be combined with isolated trominoes on either [rectangles](https://sicherman.net/n3iso-6rect2/index.html) or [L-shaped boards](https://sicherman.net/n3iso6l/index.html). George Sicherman credits the three exclusions on each page. Run `python tiling-checks.py` to replay all six cases.
+
+The [isolated pentomino pairs in L shapes](https://sicherman.net/n5l2iso/index.html) question on pages 5–6 is separate. The [pentomino rectangle results](../../tilings/isolated-pentominoes/) have their own note and checks.
