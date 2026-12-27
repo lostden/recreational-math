@@ -16,12 +16,33 @@ Please add the specific note, figure, table row or file and the commit you used.
 * Original mathematical exposition, diagrams, renderings, tables and proof certificates are available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) to the extent rights apply. Give appropriate credit, link to the licence and indicate any changes.
 * The grants cover only material we can license. Puzzle names, third-party work, original problem statements and other contributors' pre-existing results remain with their respective owners. The underlying mathematical facts can be used freely.
 
-## Sources and priority
+## Published contributions
+
+### Mike Keith · Cadaeic.net
+
+Mike Keith's [December 2026 update](https://www.cadaeic.net/primeq.htm#:~:text=2026%20December%20Update) to [The Prime Queen Attacking Problem](https://www.cadaeic.net/primeq.htm) credits Manas Agarwal for the results and illustrations, with assistance from OpenAI Codex. G. L. Honaker, Jr. posed the original problem.
+
+Keith reproduces the [11 × 11, 12 × 12, 13 × 13 and 19 × 19 diagrams](boards/prime-queen/prime-queen-diagrams.pdf). The first two improve the earlier scores of 24 and 25 to the exact maxima of 29 and 32. He also describes the [square-board checks through side 200 and the classification of perfect rectangles](boards/prime-queen/). Extending the square-board result to every larger size remains a conjecture.
+
+### Erich Friedman · Math Magic
+
+* [Digit grids, June 2003](https://erich-friedman.github.io/mathmagic/0603.html) — Ulrich Schimke's common-divisor question and four grid entries.
+* [Cube dissections, July 2014](https://erich-friedman.github.io/mathmagic/0714.html) — a 177-piece dissection at side 17 and a counterexample at side 133, obtained by scaling George Sicherman's side-19 dissection.
+* [Power grids, June 2011](https://erich-friedman.github.io/mathmagic/0611.html) — a lower bound of 42 billion rows and columns for a nontrivial powers-of-seven grid. Existence remains open.
+* [Square tilings, May 2020](https://erich-friedman.github.io/mathmagic/0520.html) — an infinite family of three-square tilings and a lower bound for 4-and-7 pairs. The [finite search](math-magic/pairs.md) excludes up to 167 pairs, so the verified bound is **at least 168 pairs**.
+
+### George Sicherman · Polycube oddities
+
+The two [same-handed G constructions](solids/pentacubes/two-g-oddities.pdf) account for seven symmetry listings. A single solid can satisfy several symmetry conditions.
+
+* The first solid appears under [CF6](https://sicherman.net/c5odd/c5cf6odd.html) and [H12](https://sicherman.net/c5odd/c5h12odd.html).
+* The second appears under [BBC2](https://sicherman.net/c5odd/c5kodd.html), [AE8](https://sicherman.net/c5odd/c5ae8odd.html), [BFF8](https://sicherman.net/c5odd/c5bff8odd.html), [EF6](https://sicherman.net/c5odd/c5fodd.html) and [EEE6](https://sicherman.net/c5odd/c5eee6odd.html).
+* The two [mixed constructions](solids/pentacubes/pair-oddities-and-tilings.pdf) are credited in the [4Q + 5X table](https://sicherman.net/c45odd2/) and the [G + X table](https://sicherman.net/c5odd2/). They use 69 and 91 pieces respectively.
+
+## Other sources and priority
 
 The [index](README.md) links to the problems and the notes identify earlier work. Several entries recheck known examples or improve a bound. A proof here does not by itself establish priority, editorial acceptance or independent peer review.
 
-Erich Friedman lists contributions on his [digit grids](https://erich-friedman.github.io/mathmagic/0603.html), [cube dissections](https://erich-friedman.github.io/mathmagic/0714.html), [power grids](https://erich-friedman.github.io/mathmagic/0611.html) and [square tilings](https://erich-friedman.github.io/mathmagic/0520.html) pages. The side-133 counterexample scales an existing side-19 dissection by George Sicherman. For the 4 and 7 square-pair problem the verified conclusion is **at least 168 pairs**.
-
-George Sicherman lists the [63 G construction](https://sicherman.net/c5odd/c5cf6odd.html) and the [82 G plus 9 X construction](https://sicherman.net/c5odd2/index.html). For the four-colour Tantrix result, see also [Rob Gardiner's independent proof of 136](https://github.com/renidrag/tantrix-136-proof). I make no priority claim for that maximum.
+For the four-colour Tantrix result, see also [Rob Gardiner's independent proof of 136](https://github.com/renidrag/tantrix-136-proof). I make no priority claim for that maximum.
 
 The common-figure exclusions, Disko model, equal-frequency counts and large odd-digit examples are additional computational notes. They are included on the strength of the arguments and checks supplied here.

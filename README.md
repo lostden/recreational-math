@@ -9,7 +9,22 @@ Can 63 identical pieces make a solid with twelve symmetries if you can rotate th
 
 I collect problems where a drawing, a short argument or a finite search can settle a question. I used OpenAI Codex to find constructions, develop proofs, write programs and run checks. Some notes give an exact answer. Others give a better example or a bound and explain what remains open.
 
-[Browse the results](#results) · [Run the checks](VERIFYING.md) · [Credits and citation](CREDITS.md) · [Download the collection](https://github.com/lostden/recreational-math/archive/refs/heads/main.zip)
+[Published contributions](#published-contributions) · [Browse the results](#results) · [Run the checks](VERIFYING.md) · [Credits and citation](CREDITS.md) · [Download the collection](https://github.com/lostden/recreational-math/archive/refs/heads/main.zip)
+
+## Published contributions
+
+In his [December 2026 update to *The Prime Queen Attacking Problem*](https://www.cadaeic.net/primeq.htm#:~:text=2026%20December%20Update), Mike Keith published four of my diagrams. On the 11 × 11 board the queen attacks **29** primes. On the 12 × 12 board it attacks **32**. Both scores reach the upper bound. [See all four boards and check the moves](boards/prime-queen/).
+
+These links go to the pages where the editors credit the work.
+
+| Editor | Pages |
+| --- | --- |
+| Mike Keith · Cadaeic.net | [The Prime Queen Attacking Problem](https://www.cadaeic.net/primeq.htm) |
+| Erich Friedman · Math Magic | [Digit grids](https://erich-friedman.github.io/mathmagic/0603.html) · [Cube dissections](https://erich-friedman.github.io/mathmagic/0714.html) · [Power grids](https://erich-friedman.github.io/mathmagic/0611.html) · [Square tilings](https://erich-friedman.github.io/mathmagic/0520.html) |
+| George Sicherman · Mixed solids | [Q and X](https://sicherman.net/c45odd2/) · [G and X](https://sicherman.net/c5odd2/) |
+| George Sicherman · G pentacubes | [CF6](https://sicherman.net/c5odd/c5cf6odd.html) · [H12](https://sicherman.net/c5odd/c5h12odd.html) · [BBC2](https://sicherman.net/c5odd/c5kodd.html) · [AE8](https://sicherman.net/c5odd/c5ae8odd.html) · [BFF8](https://sicherman.net/c5odd/c5bff8odd.html) · [EF6](https://sicherman.net/c5odd/c5fodd.html) · [EEE6](https://sicherman.net/c5odd/c5eee6odd.html) |
+
+The seven symmetry listings come from [two 63-piece solids](solids/pentacubes/). [Credits and sources](CREDITS.md#published-contributions) describe what each editor included.
 
 ## Try a result
 

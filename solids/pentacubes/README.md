@@ -20,4 +20,10 @@ G and X are pentacubes. Q is a square tetracube. CF6 and BBC2 use only one hande
 
 Run both checks in this directory with `python symmetry-checks.py` and `python tiling-checks.py`. Each CSV row describes one unit cube. Group by figure and tile to reconstruct the pieces. [The renderer](../../assets/Pentacubes.cs) uses those same CF6 coordinates. To regenerate the two graphics on Windows, run [render.ps1](../../assets/render.ps1) in PowerShell 7.4 or later.
 
-George Sicherman lists the [CF6 construction](https://sicherman.net/c5odd/c5cf6odd.html) and [G + X construction](https://sicherman.net/c5odd2/index.html). Related questions include [mixed tetracube and pentacube oddities](https://sicherman.net/c45odd2/index.html) and [isolated pentomino pairs in L shapes](https://sicherman.net/n5l2iso/index.html).
+## George Sicherman's listings
+
+The first 63-piece solid covers [CF6](https://sicherman.net/c5odd/c5cf6odd.html) and [H12](https://sicherman.net/c5odd/c5h12odd.html). The second covers [BBC2](https://sicherman.net/c5odd/c5kodd.html), [AE8](https://sicherman.net/c5odd/c5ae8odd.html), [BFF8](https://sicherman.net/c5odd/c5bff8odd.html), [EF6](https://sicherman.net/c5odd/c5fodd.html) and [EEE6](https://sicherman.net/c5odd/c5eee6odd.html).
+
+Sicherman also credits [4Q + 5X](https://sicherman.net/c45odd2/) and [G + X](https://sicherman.net/c5odd2/). The first table gives the QX figure's volume of 333 unit cubes. The second table gives the GX figure's count of 91 pentacubes.
+
+The related [isolated pentomino pairs in L shapes](https://sicherman.net/n5l2iso/index.html) question is covered in the second note.
