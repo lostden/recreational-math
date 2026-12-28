@@ -56,6 +56,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Tunneled L-trominoes](tilings/tunneled-trominoes/) | Run `python3 check.py` to check all three routes and both symmetry counts |
 | [Six squares with common holes](tilings/tetromino-layers/) | Run `python3 check.py` to build the 54 marked types and check both stacks |
 | [Largest irreducible covers](tilings/irreducible-covers/) | Run `python check.py pentominoes.txt`, `python check.py hexiamonds.txt --tri` and `python maxcheck.py pentaedges.txt`. The README gives the three exhaustive searches. |
+| [Pentaedge tilings](tilings/pentaedges/) | Run `python check.py` and `python k6.py`. The README gives the full counts in C++20. |
 | [Magic Heptominoes](tilings/magic-heptominoes/) | Run `python3 magic7.py` or compile `rectangle.cpp` as C++17 and run it with argument `7` |
 | [Consecutive primes in a 9 by 9 square](numbers/consecutive-prime-grid/) | `python small.py` checks the first possible start under the two general tests. Two C++17 checks reproduce the pandiagonal exclusion |
 | [Prime islands](numbers/prime-islands/) | `python examples.py` checks all seven diagrams. `python audit.py` checks the local coordinates, boundary factors and count identities. Two C++17 programs reproduce the frequency tables |
