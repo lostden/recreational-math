@@ -33,6 +33,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Common figures](tilings/common-figures/) | `python check.py --all --jobs 4` replays all 1,408 exclusions. The two examples in the short run illustrate the two proof methods. |
 | [Interplay](puzzles/interplay/) | The default checks all supplied blockers and their combinations. In a separate environment, install `python-sat` with CaDiCaL 1.9.5 support and run `python interplay-checks.py --complete` to prove that the blocker list is complete. |
 | [Isolated hexominoes](tilings/isolated-hexominoes/) | `python hexomino-checks.py --minima 14 23` checks one ordered pair. Omit the two numbers for every minimum claim. The default checks constructions and exclusions. |
+| [Polyiamond pairs](tilings/polyiamond-pairs/) | `python Manas-Agarwal-Polyiamond-checks.txt` checks 890 exclusions and all 110 pieces in three pentagons |
 | [Hexomino pairs](tilings/hexomino-pairs/) | `python Manas-Agarwal-Hexomino-checks.txt` checks all 798 entries, including the finite exclusion proofs and 19,377 placements |
 | [Isolated pentominoes](tilings/isolated-pentominoes/) | `minimum-rectangles.cs` checks the lower bounds, with `[RectangleCheck]::Prove("TL")` for a single pair. The Python checker handles positive examples and obstructions. |
 | [Guide to Hexominoes](tilings/hexomino-guide/) | `nebula-check.cs` tests the narrow cases. `layer-counts.cs` generates the layer results. Use `python hexomino-guide-checks.py pair7.txt triple10.txt` to compare the outlines. |

@@ -1,0 +1,455 @@
+"""Triangular-lattice tests for six tables of polyiamond pairs.
+Manas Agarwal with OpenAI Codex. Standard Python 3.10 or later.
+"""
+from itertools import product
+from functools import lru_cache
+from collections import defaultdict,Counter
+def corners(x,y,t):
+    return ((x+1,y),(x,y+1),(x+t,y+t))
+
+def cell(V):
+    x,y=map(min,zip(*V))
+    return x,y,int((x,y) not in V)
+
+def normalize(P):
+    a,b,_=map(min,zip(*P))
+    return tuple(sorted((x-a,y-b,t) for x,y,t in P))
+
+@lru_cache(None)
+def variants(letter):
+    result=set()
+    P=shapes[letter]
+    for _ in range(6):
+        result.add(normalize(P))
+        result.add(normalize([(y,x,t)for x,y,t in P]))
+        P=[cell([(-b,a+b) for a,b in corners(x,y,t)])for x,y,t in P]
+    return sorted(result)
+
+def wedge(a,b,n,cap=None):
+    # A 60-degree wedge includes the two lines x=0 and y=0.
+    # Require coverage of the individual triangles inside x+y<=n.
+    positions=defaultdict(list)
+    pitch=n+6
+    def bit(x,y,t):return 1<<(2*(pitch*x+y)+t)
+    target=sum(bit(x,y,t)for x in range(n)for y in range(n-x)for t in (0,1)if x+y+t<n)
+    for name in (a,b):
+        for piece in variants(name):
+            for dx in range(n):
+                for dy in range(n-dx):
+                    z=sum(bit(x+dx,y+dy,t)for x,y,t in piece)
+                    bits=z&target
+                    while bits:
+                        m=bits&-bits;bits-=m
+                        positions[m].append(z)
+    count=0
+    def solve(occupied):
+        nonlocal count
+        count+=1
+        if cap and count>cap:raise OverflowError
+        holes=target&~occupied
+        if not holes:return True
+        stack=None
+        while holes:
+            p=holes&-holes;holes^=p
+            legal=[z for z in positions[p] if not z&occupied]
+            if not legal:return False
+            if stack is None or len(legal)<len(stack):stack=legal
+            if len(stack)==1:break
+        return any(solve(occupied|piece) for piece in stack)
+    return 0 if solve(0)else count
+
+class Band:
+    """Read columns of rhombi. Each cell is a pair of adjacent triangles.
+    In open mode keep collisions below the band, with no obligation to
+    fill the region there. In exact mode the height is fixed.
+    """
+    def __init__(self,a,b,h,op=True):
+        self.height=h
+        self.op=op
+        self.bits=2*(h+(6 if op else 0))
+        self.full=(1<<(2*h))-1
+        self.moves=[[]for _ in range(2*h)]
+        self.extra=[]
+        self.lk={}
+        for tag,q in enumerate((a,b),1):
+            for p in variants(q):
+                for dy in range(h if op else h-max(y for x,y,t in p)):
+                    z=sum(1<<(x*self.bits+2*(y+dy)+t)for x,y,t in p)
+                    least=(z&-z).bit_length()-1
+                    if least>=2*h:self.extra.append(z)
+                    else:self.moves[least].append((z,tag))
+    def fill(self,occupied):
+        if occupied in self.lk:return self.lk[occupied]
+        result=set()
+        def extra(m,tag,idx):
+            result.add((m>>self.bits,0 if self.op else tag))
+            for j in range(idx,len(self.extra)):
+                t=self.extra[j]
+                if not m&t:extra(m|t,tag,j+1)
+        def search(m,tag):
+            holes=self.full&~m
+            if not holes:return extra(m,tag,0)
+            for z,f in self.moves[(holes&-holes).bit_length()-1]:
+                if not m&z:search(z|m,tag|f)
+        search(occupied,0)
+        self.lk[occupied]=tuple(result)
+        return self.lk[occupied]
+    def no_band(self,cap=None):
+        assert self.op
+        queue=[0];mark={0}
+        for i in queue:
+            for val,t in self.fill(i):
+                if not val:return 0
+                if val not in mark:
+                    mark.add(val);queue.append(val)
+                    if cap and len(mark)>cap:raise OverflowError
+        return len(mark)
+
+KEY="""5I 001 100 101 200 201
+5J 010 011 101 110 200
+5Q 000 001 010 011 100
+5U 001 010 011 101 110
+6A 001 011 100 101 110 200
+6E 010 011 101 110 111 210
+6F 001 010 100 101 110 200
+6H 010 011 101 110 111 200
+6I 001 100 101 200 201 300
+6L 001 010 100 101 200 201
+6O 001 010 011 100 101 110
+6P 011 101 110 111 210 211
+6S 010 011 101 110 200 201
+6U 000 001 010 011 101 110
+6V 000 001 010 011 110 111
+6X 011 100 101 110 111 200
+7A 001 010 100 101 110 111 200
+7B 001 011 100 101 110 111 200
+7C 011 101 110 200 201 300 301
+7D 001 010 011 100 101 110 200
+7E 001 100 101 110 200 201 300
+7F 001 010 100 101 110 200 201
+7G 000 001 010 011 100 101 200
+7H 011 110 111 201 210 211 300
+7I 001 100 101 200 201 300 301
+7J 001 010 011 100 110 111 210
+7K 010 011 020 101 110 111 200
+7L 010 011 110 111 201 210 211
+7M 011 101 110 111 201 210 211
+7N 011 101 110 111 200 201 300
+7P 001 100 101 110 111 201 210
+7Q 010 011 020 101 110 200 201
+7R 001 010 011 110 111 210 211
+7S 010 011 101 110 200 201 300
+7T 001 100 101 110 111 120 200
+7U 001 010 011 110 111 201 210
+7V 000 001 010 011 101 110 200
+7X 010 011 101 110 111 120 200
+7Y 021 101 110 111 120 201 210
+7Z 001 100 101 110 111 200 210"""
+shapes={k:tuple(tuple(map(int,w)) for w in v) for k,*v in map(str.split,KEY.splitlines())}
+
+def striptest(a,b,h,taper,op,tol=None,minimum=0):
+    g=Band(a,b,h,op)
+    def step(front,col):
+        ban=g.full^col
+        ans=set()
+        for m,flags in front:
+            if m&ban:continue
+            for z,t in g.fill(m|ban):
+                ans.add((z,t|flags))
+                if tol and len(ans)>tol:raise OverflowError
+        return ans
+    front={(0,0)}
+    for k in range(minimum):front=step(front,g.full)
+    active=set(front)
+    while active:
+        active=step(active,g.full)-front
+        front.update(active)
+        if tol and len(front)>tol:raise OverflowError
+    for z in range(taper):
+        n=h-z
+        col=(1<<(2*n-1))-1
+        front=step(front,col)
+        if not front:break
+    return not any(not occ and (op or flags==3) for occ,flags in front)
+
+def outlines(d):
+    # A column is a bit mask. In height h, positions 2*y and 2*y+1
+    # represent upper-left and lower-right triangles of rhombus y.
+    # Return height, prefix, repeated column, minimum length, suffix, label.
+    for h in range(2,d):
+        F=(1<<(2*h))-1
+        # Convex pentagon of width w >= h. Remove a corner triangle k<h.
+        # The first w-k columns are full, followed by k tapering columns.
+        for k in range(1,h):
+            tail=tuple((1<<(2*(h-z)-1))-1 for z in range(k))
+            yield h,(),F,h-k,tail,('convex',h,k)
+        # At a 240-degree recess, let b be the height above the horizontal
+        # edge, and e below it. h=b+e. Left triangle of side h.
+        for b in range(1,h):
+            e=h-b
+            left=tuple(F^((1<<(2*z-1))-1) for z in reversed(range(1,h+1)))
+            band=F^((1<<(2*e))-1)
+            # 120-degree and reflex angles adjacent.
+            yield h,left,band,1,(),('adjacent',b,e)
+            # 120-degree and reflex angles nonadjacent, a>=b.
+            tail=tuple(((1<<(2*(h-z)-1))-1)&band for z in range(b))
+            yield h,left,band,0,tail,('separated',b,e)
+            # Same nonadjacent case in rotated coordinates when a<b.
+            # h=a+e, repeated width b >= a+1.
+            a=b
+            tip=tuple((1<<(2*(e-z)-1))-1 for z in range(e))
+            yield h,(),F,a+1,tip,('turned',a,e)
+    # One 300-degree recess. Two finite parts, both bounded.
+    for k in range(1,d-1):
+        for a,e in product(range(1,d-k),repeat=2):
+            h=k+a+e
+            columns=[]
+            for x in range(-k,max(a,e)):
+                mask=0
+                for y in range(-e,k+a):
+                    for t in range(2):
+                        if x+y+t<(a if y>=0 else 0):
+                            mask|=1<<(2*(y+e)+t)
+                columns.append(mask)
+            yield h,tuple(columns),0,0,(),('reflex300',k,a,e)
+
+def test_five(a,b,d,cap=None,permitted=None):
+    # In the variable-length cases the middle column can be repeated
+    # indefinitely. A finite graph covers all repetition counts.
+    machines={}
+    reached=0
+    for h,prefix,band,least,suffix,case in outlines(d):
+        if permitted and not permitted(case):continue
+        if h not in machines:machines[h]=Band(a,b,h,False)
+        g=machines[h]
+        def step(front,col):
+            nonlocal reached
+            ans=set();block=g.full^col
+            for mask,tag in front:
+                if mask&block:continue
+                reached+=1
+                if cap and reached>cap:raise OverflowError
+                for z,t in g.fill(mask|block):
+                    ans.add((z,t|tag))
+            return ans
+        front={(0,0)}
+        for col in prefix+(band,)*least:
+            front=step(front,col)
+            if not front:break
+        if not front:continue
+        if band:
+            last=front
+            while last:
+                last=step(last,band)-front
+                front.update(last)
+        for col in suffix:
+            front=step(front,col)
+            if not front:break
+        if (0,3) in front:return case,reached
+    return None,reached
+
+def strip_five(i,j,p,t,cap=None):
+    # p is the obstruction depth for an ordinary band, t for a triangular end.
+    assert 0<p<=5 and 0<t<=6
+    assert all(max(y for x,y,v in S)<=3 for q in (i,j)for S in variants(q))
+    # Test all amounts of taper on the last p-1 columns in the convex case.
+    if not all(striptest(i,j,p,k,True,cap,p-k) for k in range(p)):
+        return ('unresolved taper',p,t),0
+    def possible(case):
+        mode,*args=case
+        if mode=='convex':
+            h,k=args
+            return h<p
+        if mode=='adjacent':
+            b,e=args
+            return b<t and e<t+3
+        if mode=='separated':
+            b,e=args
+            return b<p and e<t+3
+        if mode=='turned':
+            a,e=args
+            return a+1<p and e<t+3
+        if mode=='reflex300':
+            k,a,e=args
+            return k<t and a<t+3 and e<t+3
+        raise AssertionError(case)
+    # In the turned case we permit every b>=a+1 even if b>=p.
+    return test_five(i,j,max(p,t)+t+2,cap,possible)
+
+def small(a,b,n):
+    # Exact solution for the triangle of side n.
+    G=Band(a,b,n,False)
+    S={(0,0)}
+    for i in range(n):
+        mask=G.full^((1<<(2*(n-i)-1))-1)
+        S={(v,p|t)for u,p in S if not u&mask for v,t in G.fill(u|mask)}
+    return (0,3) in S
+def adjacent(a,b,d,cap=None):
+    h=d+3
+    assert max(y for k in [a,b]for p in variants(k)for x,y,t in p)<=3
+    graph=Band(a,b,d,True)
+    stride=2*(h+3)
+    bit=lambda x,y,t:1<<(stride*x+2*y+t)
+    target=sum(bit(x,y,t)for x,y,t in product(range(h),range(h),(0,1)))
+    cand=defaultdict(list)
+    def ray(T):
+        return sum(1<<((x-d)*graph.bits+2*y+t)for x,y,t in T if x>=d and y<h)
+    for q in (a,b):
+        for p in variants(q):
+            for i,j in product(range(h),repeat=2):
+                T=[(x+i,y+j,t)for x,y,t in p]
+                M=sum(bit(*v)for v in T)
+                entry=M,ray(T),ray([(y,x,t)for x,y,t in T])
+                cells=target&M
+                while cells:
+                    k=cells&-cells;cells-=k
+                    cand[k].append(entry)
+    full=graph.full
+    @lru_cache(None)
+    def end(u,t):
+        if not t:return not u
+        ban=full^((1<<(2*t-1))-1)
+        if u&ban:return False
+        return any(end(v,t-1) for v,_ in graph.fill(u|ban))
+    impossible=set()
+    visits=leaves=0
+    @lru_cache(None)
+    def side(u):
+        nonlocal visits
+        if u in impossible:return False
+        queue=[u];seen={u}
+        for s in queue:
+            visits+=1
+            if cap and visits>cap:raise OverflowError
+            if end(s,d):return True
+            for v,t in graph.fill(s):
+                if v in impossible or v in seen:continue
+                seen.add(v);queue.append(v)
+        impossible.update(seen)
+        return False
+    def solve(occ,A,B):
+        nonlocal leaves
+        todo=target&~occ
+        if not todo:
+            leaves+=1
+            if cap and leaves>cap:raise OverflowError
+            return side(A)and side(B)
+        best=None
+        while todo:
+            m=todo&-todo;todo-=m
+            legal=[v for v in cand[m]if not v[0]&occ]
+            if not legal:return False
+            if best is None or len(legal)<len(best):best=legal
+            if len(best)==1:break
+        return any(solve(occ|c,A|x,B|y)for c,x,y in best)
+    z=solve(0,0,0)
+    return z,leaves,visits
+
+# Run this file next to both CSV files, with ordinary Python 3.10 or later.
+import csv
+from pathlib import Path
+
+def read_csv(t):
+    f=Path(__file__).resolve().with_name("Manas-Agarwal-Polyiamond-"+t+".csv")
+    with f.open(encoding="utf-8",newline="") as source:
+        return list(csv.DictReader(source))
+
+def key(row):
+    return row["table"],row["first"],row["second"]
+
+def check_key():
+    assert len(shapes)==40
+    for name,S in shapes.items():
+        assert len(S)==len(set(S))==int(name[0])
+        vertices=[set(corners(*u)) for u in S]
+        live={0}
+        for i in range(len(S)):
+            live.update({j for k in live for j in range(len(S)) if len(vertices[j]&vertices[k])==2})
+        assert len(live)==len(S)
+    assert len(set(min(variants(i)) for i in shapes))==len(shapes)
+    assert all(0<=max(y for x,y,t in s)<=3 for q in shapes for s in variants(q))
+
+def check_tiling(row,tiles):
+    k,a,b=key(row)
+    w,h,r,n=[int(row[i]) for i in ('width','height','cut','pieces')]
+    assert k=='F' and w>=h>r>=1 and n==len(tiles)
+    assert row["previous"]=="?" or n<int(row["previous"])
+    required={(x,y,t)for x in range(w)for y in range(h)for t in (0,1)if x+y+t<w+h-r}
+    assert len(required)==2*w*h-r*r
+    used=set()
+    for i,p in enumerate(tiles,1):
+        q=p["type"]
+        assert int(p["piece"])==i and q in (a,b)
+        S=[tuple(map(int,c.split(','))) for c in p["triangles"].split()]
+        assert normalize(S)in variants(q)
+        assert required.issuperset(S)
+        required.difference_update(S)
+        used.add(q)
+    assert not required and used=={a,b}
+
+@lru_cache(None)
+def corner(a,b,d):
+    assert wedge(a,b,d)>0
+
+@lru_cache(None)
+def slope(a,b,d):
+    assert striptest(a,b,d,d,True)
+    for h in range(1,d):
+        assert striptest(a,b,h,h,False)
+
+def run():
+    if not __debug__:
+        raise SystemExit('Please run with assertions enabled, without -O.')
+    check_key()
+    by_pair=defaultdict(list)
+    for row in read_csv("placements"):
+        by_pair[key(row)].append(row)
+    seen=set()
+    counted=Counter()
+    count_tiled=count_pieces=0
+    for row in read_csv("results"):
+        k,a,b=key(row)
+        assert (k,a,b) not in seen
+        seen.add((k,a,b))
+        assert a in shapes and b in shapes and a<b
+        assert a[0]+b[0]==({'F57':'57','A57':'57','A67':'67'}.get(k,'77'))
+        method=row["method"]
+        if method=="tiling":
+            placements=by_pair.pop((k,a,b))
+            check_tiling(row,placements)
+            count_pieces+=len(placements)
+            count_tiled+=1
+            continue
+        assert row["previous"]=="?"
+        d,t=int(row["depth"]),int(row["slope_depth"])
+        assert d>=1 and (t>0)==(method=="both")
+        if method=="wedge":
+            corner(a,b,d)
+            if k.startswith("F"):
+                assert test_five(a,b,d)[0] is None
+        elif method=="straight":
+            assert k=="P" and Band(a,b,d).no_band()>0
+        elif method=="slope":
+            assert k in ("T","A57","A67")
+            slope(a,b,d)
+        elif method=="both":
+            assert k in ("F","F57")
+            assert striptest(a,b,t,t,True)
+            assert strip_five(a,b,d,t)[0] is None
+        elif method=="two sides":
+            assert (k,a,b,d)==("A57","5Q","7S",1)
+            assert not any(small(a,b,n) for n in range(1,2*(d+3)))
+            result,leaves,visits=adjacent(a,b,d)
+            assert not result and leaves==6174
+            print(a,b,leaves,"corner covers, none extend along both sides")
+        else:
+            raise ValueError(method)
+        counted[k]+=1
+    assert not by_pair and len(seen)==893
+    assert counted==dict(P=195,T=221,F=193,A57=40,A67=219,F57=22)
+    assert (count_tiled,count_pieces)==(3,110)
+    print("Impossible entries",dict(counted))
+    print("Verified",sum(counted.values()),"exclusions and",count_tiled,"tilings with",count_pieces,"pieces")
+
+if __name__=="__main__":
+    run()
