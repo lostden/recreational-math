@@ -1,0 +1,12 @@
+piece,minimum_inversion_only,tilings,solids,most_tilings_of_one_solid
+I,3,4,4,1
+Z,3,128,128,1
+X,3,1,1,1
+P12,5,179,177,2
+P20,5,1,1,1
+P20m,5,1684,840,6
+P22m,7,1072,1060,2
+U,9,674,472,2
+P09,9,1,1,1
+P09m,9,3337,969,12
+T,9,442,442,1
