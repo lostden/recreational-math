@@ -68,6 +68,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [One copy of every heptomino](tilings/succinct-heptominoes/) | Run `python witness.py`, `python conditions.py` and `python local.py`. The README gives the C++ enumeration, three restricted minima and the exclusion through 149. |
 | [Map folding](tilings/map-folding/) | Run `python check.py` for the arithmetic and example. The README links the pinned Lean proofs and replay instructions. |
 | [Pentacubes in 31 symmetry classes](tilings/pentacube-symmetries/) | `python zed.py` checks Z under BC10. `python auditall.py --lists` checks all examples and minimum lists. The directory gives three full replay commands |
+| [An odd cake for R](tilings/odd-pentacube-cakes/) | Run `python cakecheck.py` and `python leastcake.py`. A separate SAT calculation is included for all 5,314 smaller candidates |
 | [Odd box for A and R](tilings/odd-pentacube-boxes/) | Run `python checkbox.py` to check the tiling and exclude smaller dimensions, then `python findar.py` to reproduce the placements |
 | [Point-symmetric pentacubes](tilings/point-symmetric-pentacubes/) | Run `python seven.py` for F and `python compare.py` for the witnesses. The two C++20 searches and extension counts have separate instructions |
 | [Magic Heptominoes](tilings/magic-heptominoes/) | Run `python3 magic7.py` or compile `rectangle.cpp` as C++17 and run it with argument `7` |
