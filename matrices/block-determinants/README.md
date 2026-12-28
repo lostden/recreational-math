@@ -10,7 +10,7 @@ $$|\det M|^2\le \frac{n^3}{n^3+8}\,U.$$
 
 The first step uses two rows of a positive definite matrix with diagonal $n$. Outside the block pattern, either duplicate one row profile or use a recursive extension of a matrix one order smaller. In either case the determinant goes up by a factor of at least $1+8/n^3$. In block form, balancing or merging two parts leads to a short list of partitions. Examining the last move gives a gap below the maximum. An integral determinant cannot have square equal to $U$ in the 24 cases here. At order 91 the maximum is a square, which explains the omission.
 
-The starting point is Ehlich's block argument, described in the [survey by Browne, Egan, Hegarty and Ó Catháin](https://arxiv.org/abs/2104.06756). [Ali Uyar's preprint of December 12, 2026](https://doi.org/10.5281/zenodo.25122096) reports stronger bounds and the exact answer at order 23. My contribution here is a fully formal proof of the displayed bounds. The comparison in this submission is with the previous entries on Leaps in Bounds.
+The starting point is Ehlich's block argument, described in the [survey by Browne, Egan, Hegarty and Ó Catháin](https://arxiv.org/abs/2104.06756). [Ali Uyar's preprint of December 12, 2026](https://doi.org/10.5281/zenodo.25122096) is the source for the one-row ratio (Lemma 1) and the inverse quadratic form estimate with the 16/n term (Lemma 2). Uyar reports stronger bounds and the exact answer at order 23. My contribution here is a fully formal proof of the displayed bounds. The comparison is with the previous entries on Leaps in Bounds. The project [merged all 24 certificates](https://github.com/daniel-munro/leaps-in-bounds/pull/983).
 
 ## Verification
 
