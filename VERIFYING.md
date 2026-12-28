@@ -41,6 +41,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Math Magic](math-magic/README.txt) | `node verify.cjs` also searches the 31 grid maxima. The main runner supplies `--witnesses` for this part. The separate proof notes explain the bounds. |
 | [Equal digit frequencies](numbers/digit-frequencies/) | The Python script tests endpoints and consistency. The C# listings enumerate the root intervals. The two tables separate full counts and ranges. |
 | [Mike Keith’s integer conjectures](numbers/keith-conjectures/) | `python audit.py` checks the palindrome logs and shorter searches. The full search uses Clang. `python weights.py` uses python-flint and rebuilds the counts for 900 repdigits. |
+| [Prime magic squares](numbers/prime-magic-squares/) | `python archive_check.py` checks the ZIP and square file digests. Unzip a square and run the standalone C++17 verifier on the `.msq` file for a full check of the entries and line sums. The faster verifier uses primesieve. |
 | [World of Numbers](numbers/world-of-numbers/) | `python nine-verification.py` checks all 362,880 multipliers and both extremes. Rebuild with `nine-check.cs` followed by `python nine-verification.py --build regular.csv` to recompute the minima. Use `python palindrome-checks.py --rank 20` for the longer rank computation. |
 
 The proof in each PDF or Markdown note supplies the reasoning that connects these outputs to the question. Where a claim involves infinitely many cases, finite example checks serve as illustrations of that argument.

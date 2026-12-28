@@ -1,0 +1,24 @@
+VERIFIED B 22359 x 22359, 499924881 entries, 299256 disjoint swaps
+Largest prime 11035537423
+Every row, column and both diagonals give 120433087004965
+Checked 44720 lines.
+
+VERIFIED A 63027 x 63027, 3972402729 entries, 900417 disjoint swaps
+Largest prime 96313592413
+Every row, column and both diagonals give 2969686034462495
+Checked 126056 lines.
+
+VERIFIED B 98176 x 98176, 9638526976 entries, 1479749 disjoint swaps
+Largest prime 242614628353
+Every row, column and both diagonals give 11662393566055654
+Checked 196354 lines.
+
+VERIFIED A 161153 x 161153, 25970289409 entries, 2454854 disjoint swaps
+Largest prime 680541804539
+Every row, column and both diagonals give 53744929229689077
+Checked 322308 lines.
+
+VERIFIED B 169653 x 169653, 28782140409 entries, 2565294 disjoint swaps
+Largest prime 757306691299
+Every row, column and both diagonals give 62967319614681253
+Checked 339308 lines.

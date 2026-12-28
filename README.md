@@ -79,6 +79,7 @@ The first command checks the pieces and counts the symmetries. The second prints
 | [Quadratics and twin primes](numbers/twin-primes/cyf-41.pdf) · [Updated counts](numbers/twin-primes/cyf-41-update.pdf) | Explicit examples, including 12,837 distinct twin pairs in 100,000 inputs. These are lower bounds | [Trial division](numbers/twin-primes/) |
 | [Prime sums from ten primes](numbers/prime-subset-sums/cyf-39.pdf) | The maximum is 422 distinct prime sums, or 412 if singletons are excluded. The best explicit example here gives 284 or 274 | [Proof and checks](numbers/prime-subset-sums/) |
 | [Two searches for Mike Keith’s integer conjectures](numbers/keith-conjectures/integer-conjectures.pdf) | Repdigit polygonal numbers through 100 digits and four-base palindromes below 10⁵⁰. Both searches give finite bounds | [Programs, counts and logs](numbers/keith-conjectures/) |
+| [Prime magic squares](numbers/prime-magic-squares/prime-squares-1.pdf) | Five squares for Carlos Rivera’s Puzzle 1294, of orders 22,359 through 169,653. Each square includes both diagonals | [Downloads and verification](numbers/prime-magic-squares/) |
 | [Odd-digit triangular numbers](numbers/odd-triangular/) | Six examples in which both the index and the triangular number use exactly the five odd digits | [Check](numbers/odd-triangular/check.py) |
 | [Equal digit frequencies](numbers/digit-frequencies/) | 36 complete counts in powers and two explicitly restricted ranges | [Counts](numbers/digit-frequencies/counts.csv) |
 
@@ -86,7 +87,7 @@ The first command checks the pieces and counts the symmetries. The second prints
 
 * **Solids and tilings** — [George Sicherman](https://sicherman.net/c5odd/c5cf6odd.html), [Giovanni Resta](https://www.iread.it/Poly/index_it.php), [Torsten Sillke](https://www.math.uni-bielefeld.de/~sillke/PROBLEMS/problem_x_i), [Andrew Bayly](https://andrewbayly.github.io/2025/05/08/isolated-hexomino-pair-rectangles.html), [Michael Keller](https://www.solitairelaboratory.com/hexomino/Hexomino.html), [Alexandre Muñiz](https://puzzlezapper.com/blog/2023/02/cell-colorings/) and [Peter Esser](https://www.polyforms.eu/bfcoloring/tetrominoes.html).
 * **Boards and puzzles** — [Mike Keith](https://www.cadaeic.net/primeq.htm), [Mayhematics](https://www.mayhematics.com/t/2nq.htm), [George Bell](https://www.gibell.net/pegsolitaire/9x9/9x9index.html), [Gent's Game](https://www.solitairelaboratory.com/puzzlelaboratory/DominoGG.html), [Gamepuzzles](https://gamepuzzles.com/3color.htm), [Jaap Scherphuis](https://www.jaapsch.net/puzzles/tantrix.htm) and [The Puzzle Museum](https://www.puzzlemuseum.com/month/picm13/2013-11-disko.htm).
-* **Numbers and grids** — [Erich Friedman's Math Magic](https://erich-friedman.github.io/mathmagic/0603.html), [World of Numbers](https://worldofnumbers.com/samedigits.htm) and [Shyam Sunder Gupta](https://shyamsundergupta.net/canyoufind.htm).
+* **Numbers and grids** — [Erich Friedman's Math Magic](https://erich-friedman.github.io/mathmagic/0603.html), [World of Numbers](https://worldofnumbers.com/samedigits.htm), [Shyam Sunder Gupta](https://shyamsundergupta.net/canyoufind.htm), [Mike Keith](https://www.cadaeic.net/conjectures.htm) and [Carlos Rivera’s Prime Puzzles](https://www.primepuzzles.net/puzzles/puzz_1294.htm).
 
 ## Credit and reuse
 
