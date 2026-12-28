@@ -13,6 +13,7 @@ CORE = [
     "boards/knight-tours/knight-paths.py",
     "numbers/odd-triangular/check.py",
     "numbers/prime-subset-sums/check.py",
+    "numbers/keith-conjectures/audit.py",
     "numbers/digit-frequencies/check.py",
     "puzzles/disko/check.py",
     "tilings/common-figures/check.py",

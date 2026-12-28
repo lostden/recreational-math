@@ -8,7 +8,7 @@ python verify.py --extended
 python verify.py --extended --node
 ```
 
-The short run executes nine checks. The last command runs 36, including the short selection. It takes several minutes on a typical desktop. A nonzero exit means a check failed. The script changes to each program's folder so it can find the corresponding data. You can also run any program directly from its own folder.
+The default run checks a small selection. The last command includes that selection, the longer Python checks and the Math Magic JavaScript checks. It takes several minutes on a typical desktop. A nonzero exit means a check failed. The script changes to each program's folder so it can find the corresponding data. You can also run any program directly from its own folder.
 
 ## What a passing check means
 
@@ -40,6 +40,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Tantrix](puzzles/tantrix/) | `loop-bound.cs` and `face-count.cs` give two implementations for the edge bound. The Python program checks the three-loop case. |
 | [Math Magic](math-magic/README.txt) | `node verify.cjs` also searches the 31 grid maxima. The main runner supplies `--witnesses` for this part. The separate proof notes explain the bounds. |
 | [Equal digit frequencies](numbers/digit-frequencies/) | The Python script tests endpoints and consistency. The C# listings enumerate the root intervals. The two tables separate full counts and ranges. |
+| [Mike Keith’s integer conjectures](numbers/keith-conjectures/) | `python audit.py` checks the palindrome logs and shorter searches. The full search uses Clang. `python weights.py` uses python-flint and rebuilds the counts for 900 repdigits. |
 | [World of Numbers](numbers/world-of-numbers/) | `python nine-verification.py` checks all 362,880 multipliers and both extremes. Rebuild with `nine-check.cs` followed by `python nine-verification.py --build regular.csv` to recompute the minima. Use `python palindrome-checks.py --rank 20` for the longer rank computation. |
 
 The proof in each PDF or Markdown note supplies the reasoning that connects these outputs to the question. Where a claim involves infinitely many cases, finite example checks serve as illustrations of that argument.

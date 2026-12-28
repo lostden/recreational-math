@@ -1,0 +1,8 @@
+n from 11 up to but excluding 10^20. Part 0 of 1
+bases 2 3 5 7 intervals 1420 candidates 250 tests 0 hits 0 seconds 0.004
+bases 2 9 5 7 intervals 17614 candidates 1062 tests 0 hits 0 seconds 0.016
+bases 4 3 5 7 intervals 10035 candidates 423 tests 0 hits 0 seconds 0.018
+bases 4 9 5 7 intervals 19767 candidates 2731 tests 0 hits 0 seconds 0.021
+bases 8 3 5 7 intervals 12349 candidates 2859 tests 1 hits 0 seconds 0.022
+bases 8 9 5 7 intervals 559 candidates 86 tests 0 hits 0 seconds 0.023
+done 6 sets

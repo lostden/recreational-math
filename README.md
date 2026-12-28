@@ -78,6 +78,7 @@ The first command checks the pieces and counts the symmetries. The second prints
 | [Palindromic multiples](numbers/world-of-numbers/palindromic-multiples.pdf) and [number patterns](numbers/world-of-numbers/number-patterns.pdf) | Five World of Numbers problems, including 362,880 multiplier witnesses | [Tables and checks](numbers/world-of-numbers/) |
 | [Quadratics and twin primes](numbers/twin-primes/cyf-41.pdf) · [Updated counts](numbers/twin-primes/cyf-41-update.pdf) | Explicit examples, including 12,837 distinct twin pairs in 100,000 inputs. These are lower bounds | [Trial division](numbers/twin-primes/) |
 | [Prime sums from ten primes](numbers/prime-subset-sums/cyf-39.pdf) | The maximum is 422 distinct prime sums, or 412 if singletons are excluded. The best explicit example here gives 284 or 274 | [Proof and checks](numbers/prime-subset-sums/) |
+| [Two searches for Mike Keith’s integer conjectures](numbers/keith-conjectures/integer-conjectures.pdf) | Repdigit polygonal numbers through 100 digits and four-base palindromes below 10⁵⁰. Both searches give finite bounds | [Programs, counts and logs](numbers/keith-conjectures/) |
 | [Odd-digit triangular numbers](numbers/odd-triangular/) | Six examples in which both the index and the triangular number use exactly the five odd digits | [Check](numbers/odd-triangular/check.py) |
 | [Equal digit frequencies](numbers/digit-frequencies/) | 36 complete counts in powers and two explicitly restricted ranges | [Counts](numbers/digit-frequencies/counts.csv) |
 
