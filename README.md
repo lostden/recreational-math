@@ -13,7 +13,9 @@ I collect problems where a drawing, a short argument or a finite search can sett
 
 ## Published contributions
 
-[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **76 new bounds**. The project checked all 76 proofs in Lean.
+[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **100 new bounds** verified in Lean. These cover 55 triangle problems, 42 sign matrix orders and three covering designs.
+
+At [order 23](https://leapsinbounds.org/constants/hadamard-maxdet-23/), the biggest determinant of a matrix of 1s and −1s is at most 2,981,315,347,480,576 by [this argument](matrices/block-determinants/). Leaps in Bounds [accepted 24 bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/983) from the proof. [Ali Uyar](https://doi.org/10.5281/zenodo.25122096) reports a stronger result. I used his first two lemmas in the proof.
 
 At [order 106](https://leapsinbounds.org/constants/hadamard-maxdet-106/), the usual upper bound for sign matrices is 210 × 104⁵². I got it down to √44096 × 104⁵². The [same estimate](matrices/even-determinants/) works for a whole class of even orders. [Six bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/978) were added to the table.
 
