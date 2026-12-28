@@ -1,0 +1,6 @@
+Labeled links 22100
+Type 1 occurrences 2676
+Type 2 occurrences 5752
+Type 3 occurrences 5752
+Type 4 occurrences 2988
+Type 5 occurrences 4932

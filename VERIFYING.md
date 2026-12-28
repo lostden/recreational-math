@@ -44,6 +44,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Math Magic](math-magic/README.txt) | `node verify.cjs` also searches the 31 grid maxima. The main runner supplies `--witnesses` for this part. The separate proof notes explain the bounds. |
 | [Equal digit frequencies](numbers/digit-frequencies/) | The Python script tests endpoints and consistency. The C# listings enumerate the root intervals. The two tables separate full counts and ranges. |
 | [Mike Keith’s integer conjectures](numbers/keith-conjectures/) | `python audit.py` checks the palindrome logs and shorter searches. The full search uses Clang. `python weights.py` uses python-flint and rebuilds the counts for 900 repdigits. |
+| [C(16,6,3) ≥ 37](designs/covering-16-6-3/) | Run the C++20 enumerator, `isolate16.py` and either agreement check in the linked instructions |
 | [C(14,6,3) = 25](designs/covering-14-6-3/) | Compile and run `cover1463.cpp` with C++17. The second check runs `tripartite.cpp` and `cliques.py` |
 | [Three covering bounds](designs/covering-plane/) | In the linked Leaps in Bounds project, `lake build LeapsInBounds.Proofs.CoveringDesignPlane` compiles the three theorems |
 | [Prime magic squares](numbers/prime-magic-squares/) | `python archive_check.py` checks the ZIP and square file digests. Unzip a square and run the standalone C++17 verifier on the `.msq` file for a full check of the entries and line sums. The faster verifier uses primesieve. |

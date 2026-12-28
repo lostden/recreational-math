@@ -1,0 +1,16 @@
+Center 1 initial 273192
+After 1 48
+After 2 0
+Center 2 initial 284640
+After 1 2
+After 2 0
+Center 3 initial 314448
+After 1 8
+After 2 0
+Center 4 initial 266304
+After 1 22
+After 2 0
+Center 5 initial 477176
+After 1 8
+After 2 0
+No tight center can have seven other tight points.
