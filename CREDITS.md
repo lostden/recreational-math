@@ -18,6 +18,10 @@ Please add the specific note, figure, table row or file and the commit you used.
 
 ## Published contributions
 
+### Leaps in Bounds · Affine line arrangements
+
+On 28 December 2026, Leaps in Bounds [accepted](https://github.com/daniel-munro/leaps-in-bounds/pull/989) and [verified](https://github.com/daniel-munro/leaps-in-bounds/pull/990) three upper bounds for 10, 11 and 12 lines. The [three-page note](geometry/affine-line-sweeps/) builds on Deldor14’s earlier sweep model and points to the much smaller estimates in the project notes. OpenAI Codex developed the shorter record, formalized the argument and checked the numbers.
+
 ### Leaps in Bounds · Binary non-overlapping codes
 
 On 28 December 2026, Leaps in Bounds [accepted](https://github.com/daniel-munro/leaps-in-bounds/pull/984) and [verified](https://github.com/daniel-munro/leaps-in-bounds/pull/987) six upper bounds for lengths 30 through 35. [Manas Agarwal’s contributor page](https://leapsinbounds.org/contributors/lostden/) lists the results. The [four-page note](words/non-overlap/) starts from Simon Blackburn’s argument and pinetail-a’s earlier formalization. OpenAI Codex found the refinement, wrote the Lean proofs and checked the arithmetic.

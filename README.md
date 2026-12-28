@@ -13,7 +13,9 @@ I collect problems where a drawing, a short argument or a finite search can sett
 
 ## Published contributions
 
-[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **106 new bounds** verified in Lean. These cover 55 Heilbronn triangle bounds, 42 sign matrix orders, six binary code lengths and three covering designs.
+[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **109 new bounds** verified in Lean. The breakdown is 55 for the Heilbronn triangle problem, 42 for sign matrices, six for binary codes, three for covering designs and three for line arrangements.
+
+If three or more lines cross at the same point, how little can you write down and still reconstruct which lines met? [This example with four lines](geometry/affine-line-sweeps/Manas-Agarwal-Affine-line-sweeps.pdf) illustrates the proof behind [three accepted upper bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/989).
 
 How many binary words can you pick if no nonempty proper prefix of a word may be a suffix of any word in the set, including itself? At [length 35](https://leapsinbounds.org/constants/binary-nonoverlapping-code-35/), the upper bound fell from 306,044,776 to 291,408,279. The [four-page proof](words/non-overlap/) covers all six lengths from 30 through 35.
 
@@ -96,6 +98,7 @@ The first command checks the pieces and counts the symmetries. The second prints
 | [Quadratics and twin primes](numbers/twin-primes/cyf-41.pdf) · [Updated counts](numbers/twin-primes/cyf-41-update.pdf) | Explicit examples, including 12,837 distinct twin pairs in 100,000 inputs. These are lower bounds | [Trial division](numbers/twin-primes/) |
 | [Prime sums from ten primes](numbers/prime-subset-sums/cyf-39.pdf) | The maximum is 422 distinct prime sums, or 412 if singletons are excluded. The best explicit example here gives 284 or 274 | [Proof and checks](numbers/prime-subset-sums/) |
 | [Two searches for Mike Keith’s integer conjectures](numbers/keith-conjectures/integer-conjectures.pdf) | Repdigit polygonal numbers through 100 digits and four-base palindromes below 10⁵⁰. Both searches give finite bounds | [Programs, counts and logs](numbers/keith-conjectures/) |
+| [Which line did it cross?](geometry/affine-line-sweeps/Manas-Agarwal-Affine-line-sweeps.pdf) | Three upper bounds for arrangements of 10, 11 and 12 lines, including parallel and concurrent lines | [Lean proofs and arithmetic](geometry/affine-line-sweeps/) |
 | [Non-overlapping binary words](words/non-overlap/Manas-Agarwal-Non-overlapping-words.pdf) | Six upper bounds for lengths 30 to 35, saving 14,636,497 words at length 35 | [Proofs and arithmetic](words/non-overlap/) |
 | [A gap below the block maximum](matrices/block-determinants/Manas-Agarwal-Block-determinants.pdf) | Proofs for 24 sign matrix orders congruent to 3 modulo 4, with the first case at order 23 | [Lean proofs and arithmetic](matrices/block-determinants/) |
 | [Even orders and the Ehlich–Wojtas bound](matrices/even-determinants/Manas-Agarwal-Even-determinants.pdf) | A uniform gap for orders congruent to 2 modulo 4 with 2n − 2 outside the sums of two squares, starting at 34 | [Six examples and Lean proofs](matrices/even-determinants/) |
