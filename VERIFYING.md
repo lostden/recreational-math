@@ -51,6 +51,8 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Tunneled L-trominoes](tilings/tunneled-trominoes/) | Run `python3 check.py` to check all three routes and both symmetry counts |
 | [Six squares with common holes](tilings/tetromino-layers/) | Run `python3 check.py` to build the 54 marked types and check both stacks |
 | [Magic Heptominoes](tilings/magic-heptominoes/) | Run `python3 magic7.py` or compile `rectangle.cpp` as C++17 and run it with argument `7` |
+| [Consecutive primes in a 9 by 9 square](numbers/consecutive-prime-grid/) | `python small.py` checks the first possible start under the two general tests. Two C++17 checks reproduce the pandiagonal exclusion |
+| [Prime islands](numbers/prime-islands/) | `python examples.py` checks all seven diagrams. `python audit.py` checks the local coordinates, boundary factors and count identities. Two C++17 programs reproduce the frequency tables |
 | [Prime magic squares](numbers/prime-magic-squares/) | `python archive_check.py` checks the ZIP and square file digests. Unzip a square and run the standalone C++17 verifier on the `.msq` file for a full check of the entries and line sums. The faster verifier uses primesieve. |
 | [World of Numbers](numbers/world-of-numbers/) | `python nine-verification.py` checks all 362,880 multipliers and both extremes. Rebuild with `nine-check.cs` followed by `python nine-verification.py --build regular.csv` to recompute the minima. Use `python palindrome-checks.py --rank 20` for the longer rank computation. |
 
