@@ -47,6 +47,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [C(16,6,3) ≥ 37](designs/covering-16-6-3/) | Run the C++20 enumerator, `isolate16.py` and either agreement check in the linked instructions |
 | [C(14,6,3) = 25](designs/covering-14-6-3/) | Compile and run `cover1463.cpp` with C++17. The second check runs `tripartite.cpp` and `cliques.py` |
 | [Three covering bounds](designs/covering-plane/) | In the linked Leaps in Bounds project, `lake build LeapsInBounds.Proofs.CoveringDesignPlane` compiles the three theorems |
+| [Magic Heptominoes](tilings/magic-heptominoes/) | Run `python3 magic7.py` or compile `rectangle.cpp` as C++17 and run it with argument `7` |
 | [Prime magic squares](numbers/prime-magic-squares/) | `python archive_check.py` checks the ZIP and square file digests. Unzip a square and run the standalone C++17 verifier on the `.msq` file for a full check of the entries and line sums. The faster verifier uses primesieve. |
 | [World of Numbers](numbers/world-of-numbers/) | `python nine-verification.py` checks all 362,880 multipliers and both extremes. Rebuild with `nine-check.cs` followed by `python nine-verification.py --build regular.csv` to recompute the minima. Use `python palindrome-checks.py --rank 20` for the longer rank computation. |
 
