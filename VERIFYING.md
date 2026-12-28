@@ -45,6 +45,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Math Magic](math-magic/README.txt) | `node verify.cjs` also searches the 31 grid maxima. The main runner supplies `--witnesses` for this part. The separate proof notes explain the bounds. |
 | [Equal digit frequencies](numbers/digit-frequencies/) | The Python script tests endpoints and consistency. The C# listings enumerate the root intervals. The two tables separate full counts and ranges. |
 | [Mike Keith’s integer conjectures](numbers/keith-conjectures/) | `python audit.py` checks the palindrome logs and shorter searches. The full search uses Clang. `python weights.py` uses python-flint and rebuilds the counts for 900 repdigits. |
+| [Affine line arrangements](geometry/affine-line-sweeps/) | Run `python count.py` to verify the example and compute all three integers. The Lean proofs recover the missing partners in the sweep |
 | [Non-overlapping words](words/non-overlap/) | Run `python bounds.py` for the exact rational calculations. Five Lean files prove the inequalities and the six bounds |
 | [Block determinant bounds](matrices/block-determinants/) | Run `python integers.py` for all 24 arithmetic checks. Thirteen Lean files cover the matrix inequalities and numerical instances |
 | [Even determinant bounds](matrices/even-determinants/) | Run `python integers.py` to check all six integer bounds. The eight Lean files prove the general theorem. |
