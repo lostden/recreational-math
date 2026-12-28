@@ -13,7 +13,11 @@ I collect problems where a drawing, a short argument or a finite search can sett
 
 ## Published contributions
 
-[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with three new lower bounds for covering designs. The bounds are [40 for C(14,5,3)](https://leapsinbounds.org/constants/covering-design-14-5-3/), [100 for C(15,6,4)](https://leapsinbounds.org/constants/covering-design-15-6-4/) and [229 for C(16,7,5)](https://leapsinbounds.org/constants/covering-design-16-7-5/). [Read the two-page proof](designs/covering-plane/Manas-Agarwal-Covering-plane.pdf) or [see the accepted Lean proofs](https://github.com/daniel-munro/leaps-in-bounds/pull/971).
+[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **58 new bounds**. The project checked all 58 proofs in Lean.
+
+For the Heilbronn triangle problem, one [estimate for an integral](geometry/heilbronn/) gives 28 tighter upper bounds for [points in a triangle](https://leapsinbounds.org/families/heilbronn-triangle/) and 27 for [points in a square](https://leapsinbounds.org/families/heilbronn-square/). The [55 accepted proofs](https://github.com/daniel-munro/leaps-in-bounds/pull/973) leave the exact values open.
+
+The three lower bounds for covering designs are [40 for C(14,5,3)](https://leapsinbounds.org/constants/covering-design-14-5-3/), [100 for C(15,6,4)](https://leapsinbounds.org/constants/covering-design-15-6-4/) and [229 for C(16,7,5)](https://leapsinbounds.org/constants/covering-design-16-7-5/). [Read the two-page proof](designs/covering-plane/Manas-Agarwal-Covering-plane.pdf) or [see the accepted Lean proofs](https://github.com/daniel-munro/leaps-in-bounds/pull/971).
 
 George Sicherman credits my [two minimum pentomino rectangles and 56 impossibility proofs](https://sicherman.net/n5rectpairsep/index.html). He also lists six exclusions involving isolated trominoes on [rectangles](https://sicherman.net/n3iso-6rect2/index.html) and [L-shaped boards](https://sicherman.net/n3iso6l/index.html). [Explore the two tilings and their checks](tilings/isolated-pentominoes/).
 

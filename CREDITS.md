@@ -18,6 +18,10 @@ Please add the specific note, figure, table row or file and the commit you used.
 
 ## Published contributions
 
+### Leaps in Bounds · Heilbronn triangle problem
+
+On 28 December 2026, Leaps in Bounds [accepted](https://github.com/daniel-munro/leaps-in-bounds/pull/973) and [recorded verification of](https://github.com/daniel-munro/leaps-in-bounds/pull/974) 55 upper bounds. [Manas Agarwal’s page](https://leapsinbounds.org/contributors/lostden/) lists 28 for the triangle and 27 for the square. The [note and Lean code](geometry/heilbronn/) use calderaprime’s weighted inequalities. OpenAI Codex derived the new rational estimate, chose parameters, wrote the formal proofs and ran the checks.
+
 ### Leaps in Bounds · Covering designs
 
 [Manas Agarwal’s contributor page](https://leapsinbounds.org/contributors/lostden/) lists all three results under new bounds.

@@ -2,6 +2,8 @@
 
 **Manas Agarwal with OpenAI Codex · 28 December 2026**
 
+[Leaps in Bounds credits all 55 improvements](https://leapsinbounds.org/contributors/lostden/). The [accepted Lean proofs](https://github.com/daniel-munro/leaps-in-bounds/pull/973) passed the [project’s verification](https://github.com/daniel-munro/leaps-in-bounds/pull/974).
+
 [Three-page note with all 55 bounds](Manas-Agarwal-Heilbronn-bounds.pdf) · [Rational angle proof](HeilbronnRationalAngle.lean) · [Triangle bounds](HeilbronnRationalTriangle.lean) · [Square bounds](HeilbronnRationalSquare.lean) · [Parameters](parameters.csv) · [Arithmetic check](angleaudit.py)
 
 Place *n* points in a triangle or a square. The goal is to make the smallest triangle determined by three of them as large as possible. Measure area relative to the container. The bounds here constrain what any configuration can achieve.
