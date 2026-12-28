@@ -50,6 +50,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Polyomino Venn diagrams](geometry/polyvenn-rectangles/) | Run `python check.py` for the block conditions, exact labels and one simple boundary per set. The general proof is in the note |
 | [Six sets in two rows](geometry/two-row-polyvenns/six/) | Run `python check6.py` to check the counterexample. The optional `moves.cpp` and `recount.py` give and independently check the lower bound |
 | [Two-row polyomino Venn diagrams](geometry/two-row-polyvenns/) | Two C++20 searches count the five-set cases. Separate programs enumerate smaller cases by direct shape and labeling searches |
+| [Different triangle areas in a fan](geometry/distinct-triangle-areas/) | The proof is on paper. `python check.py` checks arc counts and fans by integer arithmetic |
 | [Non-empty strips](geometry/non-empty-strips/) | The proof uses no computer. `python check.py` illustrates the projection gaps and selection counts |
 | [Heilbronn triangle problem](geometry/heilbronn/) | Run `python3 angleaudit.py` for 1,141 hull cases. The formal proofs build in the linked Lean project |
 | [C(16,6,3) ≥ 37](designs/covering-16-6-3/) | Run the C++20 enumerator, `isolate16.py` and either agreement check in the linked instructions |
