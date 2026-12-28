@@ -62,6 +62,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Pentaedge tilings](tilings/pentaedges/) | Run `python check.py` and `python k6.py`. The README gives the full counts in C++20. |
 | [One copy of every heptomino](tilings/succinct-heptominoes/) | Run `python witness.py`, `python conditions.py` and `python local.py`. The README gives the C++ enumeration, three restricted minima and the exclusion through 149. |
 | [Map folding](tilings/map-folding/) | Run `python check.py` for the arithmetic and example. The README links the pinned Lean proofs and replay instructions. |
+| [Pentacubes in 31 symmetry classes](tilings/pentacube-symmetries/) | `python zed.py` checks Z under BC10. `python auditall.py --lists` checks all examples and minimum lists. The directory gives three full replay commands |
 | [Point-symmetric pentacubes](tilings/point-symmetric-pentacubes/) | Run `python seven.py` for F and `python compare.py` for the witnesses. The two C++20 searches and extension counts have separate instructions |
 | [Magic Heptominoes](tilings/magic-heptominoes/) | Run `python3 magic7.py` or compile `rectangle.cpp` as C++17 and run it with argument `7` |
 | [Consecutive primes in a 9 by 9 square](numbers/consecutive-prime-grid/) | `python small.py` checks the first possible start under the two general tests. Two C++17 checks reproduce the pandiagonal exclusion |
