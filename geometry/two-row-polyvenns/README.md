@@ -15,7 +15,7 @@ Use each binary word once on a rectangle of height two. Each bit must occupy an 
 
 The five-set count is the same in two runs using different reflection handling. In 128 of these diagrams the empty cell is fourth from the nearer end. In every other diagram it is in a corner. The [noncorner example](odd.txt) is drawn in the note.
 
-Bultena, Klimesh and Ruskey's preprint mentions an unfinished count for five sets and lists 34 and 3,034 for the two preceding cases. My counts follow the equivalence stated above. The reason for the difference is unclear. I have no conclusion here about the six-set existence question.
+Bultena, Klimesh and Ruskey's preprint mentions an unfinished count for five sets and lists 34 and 3,034 for the two preceding cases. My counts follow the equivalence stated above. The reason for the difference is unclear. The [six-set note](six/) gives a counterexample to Conjecture 5 of the journal article, along with 23,296 inequivalent examples.
 
 ## Reproduce
 
