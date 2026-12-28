@@ -39,6 +39,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Isolated pentominoes](tilings/isolated-pentominoes/) | `minimum-rectangles.cs` checks the lower bounds, with `[RectangleCheck]::Prove("TL")` for a single pair. The Python checker handles positive examples and obstructions. |
 | [Guide to Hexominoes](tilings/hexomino-guide/) | `nebula-check.cs` tests the narrow cases. `layer-counts.cs` generates the layer results. Use `python hexomino-guide-checks.py pair7.txt triple10.txt` to compare the outlines. |
 | [Knight tours](boards/knight-tours/) | `python knight-paths.py --count 12` enumerates quarter-turn circuits for side 12. See `knight-counts.cs` for larger counts. |
+| [Essential pieces in Interplay](puzzles/interplay/essential/) | Run `python check.py` and `python statistics_check.py`. The README gives two independent enumerations. |
 | [Chessboard](boards/chessboard/) | `four-holes.cs` covers square and domino placements. `python triangle-checks.py --all` prints the stepped dissections. |
 | [Tantrix](puzzles/tantrix/) | `loop-bound.cs` and `face-count.cs` give two implementations for the edge bound. The Python program checks the three-loop case. |
 | [Math Magic](math-magic/README.txt) | `node verify.cjs` also searches the 31 grid maxima. The main runner supplies `--witnesses` for this part. The separate proof notes explain the bounds. |

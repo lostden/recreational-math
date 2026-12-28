@@ -77,7 +77,7 @@ The first command checks the pieces and counts the symmetries. The second prints
 | [Non-intersecting knight tours](boards/knight-tours/knight-tours.pdf) | Quarter-turn questions for sides 12, 14 and 21 | [Paths and counts](boards/knight-tours/) |
 | [Chessboard dissections](boards/chessboard/chessboard-dissections.pdf) | Stepped cuts, four missing cells and two-domino placements | [Checks](boards/chessboard/) |
 | [Peg solitaire](boards/peg-solitaire/nine-by-nine.pdf) | A 32-jump loop ending at a5, an exclusion of 33 and a 31-move central game of unknown optimality | [Moves and check](boards/peg-solitaire/) |
-| [Interplay](puzzles/interplay/interplay.pdf) | A minimum mutual lockout of 34 pieces | [Blockers and check](puzzles/interplay/) |
+| [Interplay](puzzles/interplay/interplay.pdf) and [essential pieces](puzzles/interplay/essential/Manas-Agarwal-Interplay.pdf) | The minimum is 34 pieces. There are 802 full lockouts where every piece is needed. | [Original check](puzzles/interplay/) · [All positions and checks](puzzles/interplay/essential/) |
 | [Gent's Game](puzzles/dominoes/dominoes.pdf) | Extremes for unique pairs and repeated dominoes. The minimum frequency product remains open | [Check](puzzles/dominoes/) |
 | [Vee-21 colours](puzzles/vee-21/vee-21.pdf) and [locks](puzzles/vee-21/locked-vees.pdf) | Eight classes of three-colour arrangements and two locks under a rigid planar model | [Checks](puzzles/vee-21/) |
 | [Tantrix](puzzles/tantrix/loop-scores.pdf) | Loop maxima of 136 and 25. See [independent work on 136](https://github.com/renidrag/tantrix-136-proof) | [Checks](puzzles/tantrix/) |
