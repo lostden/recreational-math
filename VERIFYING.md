@@ -47,6 +47,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Mike Keith’s integer conjectures](numbers/keith-conjectures/) | `python audit.py` checks the palindrome logs and shorter searches. The full search uses Clang. `python weights.py` uses python-flint and rebuilds the counts for 900 repdigits. |
 | [Even determinant bounds](matrices/even-determinants/) | Run `python integers.py` to check all six integer bounds. The eight Lean files prove the general theorem. |
 | [Maximal determinants](matrices/determinant-bounds/) | Run `python check.py` for all 12 rows. The six Lean files prove the matrix argument and the resulting integer bounds |
+| [Rectangular polyVenn extensions](geometry/polyvenn-rectangles/extensions/) | Run `python verify.py 23` for all 43 files and the four doubled rectangles. Use `--quick` for the building blocks and census |
 | [Polyomino Venn diagrams](geometry/polyvenn-rectangles/) | Run `python check.py` for the block conditions, exact labels and one simple boundary per set. The general proof is in the note |
 | [Six sets in two rows](geometry/two-row-polyvenns/six/) | Run `python check6.py` to check the counterexample. The optional `moves.cpp` and `recount.py` give and independently check the lower bound |
 | [Two-row polyomino Venn diagrams](geometry/two-row-polyvenns/) | Two C++20 searches count the five-set cases. Separate programs enumerate smaller cases by direct shape and labeling searches |

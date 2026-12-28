@@ -23,6 +23,8 @@ The starting rectangle for n = 2p comes from Theorem 7 of [Bultena, Klimesh and 
 
 [John Seamons (2026)](https://doi.org/10.5281/zenodo.23461432) gives several individual rectangles including 7 × 73. The illustration above was generated from the induction in this note. I make no priority claim for the individual examples. The construction leaves open the general case of prime n with 2ⁿ − 1 composite.
 
+[An extension through 23 sets](extensions/) covers every dimension pair in that range and gives new infinite families, including widths 23, 89, 47 and 178,481.
+
 ## Reproduce the results
 
 Python 3.10 or later, standard library only. Run these in this directory.
