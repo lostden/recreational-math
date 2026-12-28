@@ -18,6 +18,12 @@ Please add the specific note, figure, table row or file and the commit you used.
 
 ## Published contributions
 
+### Leaps in Bounds · Covering designs
+
+[Manas Agarwal’s contributor page](https://leapsinbounds.org/contributors/lostden/) lists all three results under new bounds.
+
+[Three new lower bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/971) were merged on 28 December 2026 and [verified by the project](https://github.com/daniel-munro/leaps-in-bounds/pull/972). The certificates credit Manas Agarwal (@lostden) and identify OpenAI Codex as finding and formalizing the argument. [C(14,5,3) ≥ 40](https://leapsinbounds.org/constants/covering-design-14-5-3/) gives [C(15,6,4) ≥ 100](https://leapsinbounds.org/constants/covering-design-15-6-4/) and [C(16,7,5) ≥ 229](https://leapsinbounds.org/constants/covering-design-16-7-5/) by point deletion. [The note and Lean source](designs/covering-plane/) also discuss the separate stronger computational claim for the first problem.
+
 ### Mike Keith · Cadaeic.net
 
 Mike Keith's [December 2026 update](https://www.cadaeic.net/primeq.htm#:~:text=2026%20December%20Update) to [The Prime Queen Attacking Problem](https://www.cadaeic.net/primeq.htm) credits Manas Agarwal for the results and illustrations, with assistance from OpenAI Codex. G. L. Honaker, Jr. posed the original problem.

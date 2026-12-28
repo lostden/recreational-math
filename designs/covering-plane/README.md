@@ -2,6 +2,8 @@
 
 **Manas Agarwal with OpenAI Codex**
 
+[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) [merged the three proofs](https://github.com/daniel-munro/leaps-in-bounds/pull/971) on 28 December 2026 and [recorded the verification of each certificate](https://github.com/daniel-munro/leaps-in-bounds/pull/972).
+
 [Read the two-page proof](Manas-Agarwal-Covering-plane.pdf) · [Lean proof](CoveringDesignPlane.lean) · [Proof and three certificates in the project](https://github.com/lostden/leaps-in-bounds/commit/c9e408ac0f7eb12b69721b8878083fffca9ca958)
 
 A covering design is a family of *k*-point blocks on *v* points that contains every *t*-point set in at least one block. The least possible number of blocks is written C(*v*, *k*, *t*).

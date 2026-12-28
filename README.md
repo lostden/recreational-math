@@ -13,6 +13,8 @@ I collect problems where a drawing, a short argument or a finite search can sett
 
 ## Published contributions
 
+[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with three new lower bounds for covering designs. The bounds are [40 for C(14,5,3)](https://leapsinbounds.org/constants/covering-design-14-5-3/), [100 for C(15,6,4)](https://leapsinbounds.org/constants/covering-design-15-6-4/) and [229 for C(16,7,5)](https://leapsinbounds.org/constants/covering-design-16-7-5/). [Read the two-page proof](designs/covering-plane/Manas-Agarwal-Covering-plane.pdf) or [see the accepted Lean proofs](https://github.com/daniel-munro/leaps-in-bounds/pull/971).
+
 George Sicherman credits my [two minimum pentomino rectangles and 56 impossibility proofs](https://sicherman.net/n5rectpairsep/index.html). He also lists six exclusions involving isolated trominoes on [rectangles](https://sicherman.net/n3iso-6rect2/index.html) and [L-shaped boards](https://sicherman.net/n3iso6l/index.html). [Explore the two tilings and their checks](tilings/isolated-pentominoes/).
 
 In his [December 2026 update to *The Prime Queen Attacking Problem*](https://www.cadaeic.net/primeq.htm#:~:text=2026%20December%20Update), Mike Keith published four of my diagrams. On the 11 × 11 board the queen attacks **29** primes. On the 12 × 12 board it attacks **32**. Both scores reach the upper bound. [See all four boards and check the moves](boards/prime-queen/).
