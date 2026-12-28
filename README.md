@@ -13,7 +13,9 @@ I collect problems where a drawing, a short argument or a finite search can sett
 
 ## Published contributions
 
-[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **70 new bounds**. The project checked all 70 proofs in Lean.
+[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **76 new bounds**. The project checked all 76 proofs in Lean.
+
+At [order 106](https://leapsinbounds.org/constants/hadamard-maxdet-106/), the usual upper bound for sign matrices is 210 × 104⁵². I got it down to √44096 × 104⁵². The [same estimate](matrices/even-determinants/) works for a whole class of even orders. [Six bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/978) were added to the table.
 
 Fill a 65 by 65 matrix with 1s and −1s. The [new upper bound on its absolute determinant](https://leapsinbounds.org/constants/hadamard-maxdet-65/) is about 0.58% smaller. The [same argument](matrices/determinant-bounds/) works for 11 other sizes. [All 12 proofs](https://github.com/daniel-munro/leaps-in-bounds/pull/975) use both the row and the column inner products.
 

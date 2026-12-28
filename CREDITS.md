@@ -20,6 +20,8 @@ Please add the specific note, figure, table row or file and the commit you used.
 
 ### Leaps in Bounds · Maximal determinants
 
+On 28 December 2026, Leaps in Bounds [accepted](https://github.com/daniel-munro/leaps-in-bounds/pull/978) and [verified](https://github.com/daniel-munro/leaps-in-bounds/pull/979) six more determinant bounds at orders 34, 58, 70, 78, 94 and 106. [Manas Agarwal’s page](https://leapsinbounds.org/contributors/lostden/) lists them. OpenAI Codex derived the estimates, wrote the Lean proofs and ran the checks. The [four-page note](matrices/even-determinants/) credits pinetail-a for earlier formal results and cites Bryan Sanchez’s stronger numerical bounds for the first five orders.
+
 On 28 December 2026, Leaps in Bounds [accepted](https://github.com/daniel-munro/leaps-in-bounds/pull/975) and [verified](https://github.com/daniel-munro/leaps-in-bounds/pull/976) 12 upper bounds for the [maximal determinant of a sign matrix](https://leapsinbounds.org/families/hadamard-maxdet/). The project credits [Manas Agarwal](https://leapsinbounds.org/contributors/lostden/). The [proof and exact values](matrices/determinant-bounds/) use pinetail-a’s spectral product bound and divisibility argument. OpenAI Codex found the projection argument, chose the parameters, wrote the formal proofs and ran the checks.
 
 ### Leaps in Bounds · Heilbronn triangle problem
