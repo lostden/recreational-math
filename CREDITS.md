@@ -18,6 +18,10 @@ Please add the specific note, figure, table row or file and the commit you used.
 
 ## Published contributions
 
+### Leaps in Bounds · Binary non-overlapping codes
+
+On 28 December 2026, Leaps in Bounds [accepted](https://github.com/daniel-munro/leaps-in-bounds/pull/984) and [verified](https://github.com/daniel-munro/leaps-in-bounds/pull/987) six upper bounds for lengths 30 through 35. [Manas Agarwal’s contributor page](https://leapsinbounds.org/contributors/lostden/) lists the results. The [four-page note](words/non-overlap/) starts from Simon Blackburn’s argument and pinetail-a’s earlier formalization. OpenAI Codex found the refinement, wrote the Lean proofs and checked the arithmetic.
+
 ### Leaps in Bounds · Maximal determinants
 
 On 28 December 2026, Leaps in Bounds [accepted](https://github.com/daniel-munro/leaps-in-bounds/pull/983) and [verified](https://github.com/daniel-munro/leaps-in-bounds/pull/985) 24 upper bounds for orders 23 through 119 congruent to 3 modulo 4, excluding 91. [Manas Agarwal’s contributor page](https://leapsinbounds.org/contributors/lostden/) lists all 24. The [five-page proof](matrices/block-determinants/) uses Ehlich’s block form and Lemmas 1 and 2 of [Ali Uyar’s preprint](https://doi.org/10.5281/zenodo.25122096), which reports stronger bounds. OpenAI Codex adapted the argument, formalized it and ran the checks. The [updated submission notes](https://github.com/daniel-munro/leaps-in-bounds/pull/986) identify the two lemmas.

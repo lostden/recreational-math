@@ -13,7 +13,9 @@ I collect problems where a drawing, a short argument or a finite search can sett
 
 ## Published contributions
 
-[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **100 new bounds** verified in Lean. These cover 55 triangle problems, 42 sign matrix orders and three covering designs.
+[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **106 new bounds** verified in Lean. These cover 55 Heilbronn triangle bounds, 42 sign matrix orders, six binary code lengths and three covering designs.
+
+How many binary words can you pick if no nonempty proper prefix of a word may be a suffix of any word in the set, including itself? At [length 35](https://leapsinbounds.org/constants/binary-nonoverlapping-code-35/), the upper bound fell from 306,044,776 to 291,408,279. The [four-page proof](words/non-overlap/) covers all six lengths from 30 through 35.
 
 At [order 23](https://leapsinbounds.org/constants/hadamard-maxdet-23/), the biggest determinant of a matrix of 1s and −1s is at most 2,981,315,347,480,576 by [this argument](matrices/block-determinants/). Leaps in Bounds [accepted 24 bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/983) from the proof. [Ali Uyar](https://doi.org/10.5281/zenodo.25122096) reports a stronger result. I used his first two lemmas in the proof.
 
