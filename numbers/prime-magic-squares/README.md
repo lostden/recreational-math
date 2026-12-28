@@ -2,7 +2,7 @@
 
 **Manas Agarwal, with OpenAI Codex**
 
-I constructed the following squares for [Carlos Rivera’s Puzzle 1294](https://www.primepuzzles.net/puzzles/puzz_1294.htm). The [two-page note](prime-squares-1.pdf) explains the method and gives the line sums. The files below specify every entry. A verifier can read them directly without running the construction.
+I constructed the following squares for [Carlos Rivera’s Puzzle 1294](https://www.primepuzzles.net/puzzles/puzz_1294.htm). The [two-page note](prime-squares-1.pdf) explains the method and gives the first five line sums. The files below specify every entry, including the two larger squares of orders 582,096 and 635,526. A verifier can read them directly without running the construction.
 
 * **Type A** uses 1 and the first n² − 1 odd primes.
 * **Type B** uses the first n² odd primes.
@@ -16,6 +16,8 @@ I constructed the following squares for [Carlos Rivera’s Puzzle 1294](https://
 | B | 98,176 | 9,638,526,976 | 242,614,628,353 | 11,662,393,566,055,654 | [B98176.zip](https://raw.githubusercontent.com/lostden/recreational-math/main/numbers/prime-magic-squares/squares/B98176.zip) (7.1 MB) |
 | A | 161,153 | 25,970,289,409 | 680,541,804,539 | 53,744,929,229,689,077 | [A161153.zip](https://raw.githubusercontent.com/lostden/recreational-math/main/numbers/prime-magic-squares/squares/A161153.zip) (12.2 MB) |
 | B | 169,653 | 28,782,140,409 | 757,306,691,299 | 62,967,319,614,681,253 | [B169653.zip](https://raw.githubusercontent.com/lostden/recreational-math/main/numbers/prime-magic-squares/squares/B169653.zip) (12.8 MB) |
+| A | 582,096 | 338,835,753,216 | 9,783,666,605,473 | 2,796,326,938,733,896,530 | [A582096.zip](https://raw.githubusercontent.com/lostden/recreational-math/main/numbers/prime-magic-squares/squares/A582096.zip) (49.5 MB) |
+| B | 635,526 | 403,893,296,676 | 11,735,739,473,257 | 3,662,582,627,851,849,780 | [B635526.zip](https://raw.githubusercontent.com/lostden/recreational-math/main/numbers/prime-magic-squares/squares/B635526.zip) (52.3 MB) |
 
 Each ZIP contains a plain text `.msq` file. For perspective, B22359 describes 499,924,881 cells with 22,359 layout triples and 299,256 exchanges.
 
