@@ -1,0 +1,482 @@
+"""Hexomino tables. Manas Agarwal with OpenAI Codex.
+Run with Python 3.10 or later. Save this file beside both CSV files
+and run python Manas-Agarwal-Hexomino-checks.txt in that folder.
+No packages, source pages or network connection are needed.
+The numbers 1 to 35 are George Sicherman's, as drawn in the note.
+"""
+
+from collections import deque
+from functools import lru_cache
+from itertools import product
+from pathlib import Path
+
+NAMES = ('1', '2o', '2a', '3', '4')
+HOLES = (1, 2, 2, 3, 4)
+# In a vertical column, 1 means remove its top cell and 2 its bottom cell.
+ENDS = (((1, 0),), ((1, 2),), ((3, 0), (1, 1)), ((3, 1),), ((3, 3),))
+# Strip types 0, 1, 2 count missing endpoints of the side under study.
+REQUIRED = (((0,1),(0,1)), ((1,),(1,)), ((0,2),(1,)),
+            ((1,2),(1,2)), ((2,),(2,)))
+SHAPES = [''] + '''######
+#/#/#/#/##
+#/#/#/##/#
+#/#/#/##/.#
+#/#/#/###
+#/#/##/#/#
+#/#/##/##
+#/#/##/.#/.#
+#/#/##/.##
+#/#/###/#
+#/#/###/.#
+#/#/###/..#
+#/##/#/##
+#/##/##/#
+#/##/##/.#
+#/##/###
+#/##/.#/##
+#/##/.#/.##
+#/##/.##/.#
+#/##/.##/..#
+#/###/##
+#/###/#.#
+#/###/.#/.#
+#/###/.##
+#/####/#
+#/####/.#
+#/####/..#
+#/####/...#
+#/#.#/###
+##/#/#/##
+##/##/##
+##/###/.#
+##/.##/##
+.#/##/.##/.#
+.#/###/.#/.#'''.split()
+assert len(SHAPES) == 36
+
+@lru_cache(None)
+def forms(i):
+    pts = {(x, y) for y, row in enumerate(SHAPES[i].split('/'))
+           for x, letter in enumerate(row) if letter == '#'}
+    result = set()
+    assert len(pts) == 6
+    for turn in range(4):
+        pts = {(-y, x) for x, y in pts}
+        for s in (1,-1):
+            x0 = min(x for x, y in pts)
+            y0 = min(s*y for x, y in pts)
+            result.add(tuple(sorted((x-x0, s*y-y0) for x, y in pts)))
+    return sorted(result)
+
+assert len({tuple(forms(i)) for i in range(1,36)}) == 35
+
+class Columns:
+    """Read one column at a time, tracking all already used cells to the right."""
+    def __init__(self, a, b, height, open_bottom):
+        self.h = height
+        self.stride = height + (5 if open_bottom else 0)
+        self.full = (1 << height) - 1
+        self.open = open_bottom
+        self.at = [[] for _ in range(height)]
+        self.below = []
+        for tag, piece in enumerate((a, b), 1):
+            for shape in forms(piece):
+                top = height if open_bottom else height - max(y for x, y in shape)
+                for offset in range(top):
+                    cells = sum(1 << (x*self.stride + y+offset) for x, y in shape)
+                    move = (cells, 0 if open_bottom else tag)
+                    active = cells & self.full
+                    if active:
+                        # Every placement that fills the first hole has its
+                        # uppermost cell in this column at that hole.
+                        self.at[(active & -active).bit_length()-1].append(move)
+                    else:
+                        self.below.append(cells)
+        self.memo = {}
+        self.last = {}
+
+    def steps(self, mask):
+        if mask in self.memo:
+            return self.memo[mask]
+        out = set()
+        def extras(occ, tags, start):
+            out.add((occ >> self.stride, tags))
+            # A leftmost column can lie entirely below the strip.
+            for k in range(start, len(self.below)):
+                cells = self.below[k]
+                if not occ & cells:
+                    extras(occ | cells, tags, k+1)
+        def fill(occ, tags):
+            gaps = self.full & ~occ
+            if not gaps:
+                extras(occ, tags, 0)
+                return
+            row = (gaps & -gaps).bit_length()-1
+            for cells, tag in self.at[row]:
+                if not (cells & occ):
+                    fill(occ | cells, tags | tag)
+        fill(mask, 0)
+        self.memo[mask] = tuple(out)
+        return self.memo[mask]
+
+    def hole(self, flags):
+        return (flags & 1) | ((flags >> 1) << (self.h-1))
+
+    def exact(self, left, right, limit=None):
+        # A path of any length >= 2, ending with both types used.
+        initial = self.hole(left)
+        edge = self.hole(right)
+        todo = deque(self.steps(initial))
+        seen = set(todo)
+        while todo:
+            mask, used = todo.popleft()
+            if not mask & edge and mask <= self.full:
+                if any(nxt == 0 and (used | extra) == 3
+                       for nxt, extra in self.steps(mask | edge)):
+                    return True
+            for nxt, tags in self.steps(mask):
+                st = (nxt, used | tags)
+                if st not in seen:
+                    seen.add(st)
+                    todo.append(st)
+                    if limit and len(seen)>limit:
+                        return None
+        return False
+
+    def strip(self, kind, minimum, mod=6, limit=None, swap=False):
+        # Keep all attainable side lengths mod 'mod', counting off a finite
+        # initial segment exactly. There is no bound on the side length.
+        left, right = ((0, 0), (1, 0), (1, 1))[kind]
+        if swap:
+            left, right = right, left
+        todo = deque((m, 1) for m, tags in self.steps(left))
+        seen = set(todo)
+        lengths = set()
+        while todo:
+            m, length = todo.popleft()
+            if length+1 >= minimum and not m & right and m < (1 << self.stride):
+                if (0,0) in self.steps(m | right):
+                    lengths.add((length+1) % mod)
+                    if len(lengths)==mod:
+                        break
+            n = length+1
+            if n == minimum-1+mod:
+                n -= mod
+            for nxt, tags in self.steps(m):
+                st = nxt, n
+                if st not in seen:
+                    seen.add(st)
+                    todo.append(st)
+                    if limit and len(seen)>limit:
+                        return None
+        return lengths
+
+def viable(edge, case, mod=6):
+    def lengths(types):
+        return set.intersection(*(edge[t] for t in types))
+    across, down = REQUIRED[case]
+    return any((w*h-HOLES[case]) % 6 == 0
+               for w,h in product(lengths(across), lengths(down)))
+
+def open_strips(i,j,d,limit):
+    C=Columns(i,j,d,True)
+    seen={0};todo=[0]
+    for m in todo:
+        for new,flag in C.steps(m):
+            if not new:return False
+            if new not in seen:
+                todo.append(new);seen.add(new)
+                if limit and len(seen)>limit:return None
+    return len(seen)
+
+def bend(i,j,d,cap=None):
+    # Cover only the central a by b rectangle. Once it is tiled, no connected
+    # piece can meet both remaining arms. Complete each one by a graph search.
+    calls=0
+    machines={t:Columns(i,j,t,False) for t in range(1,d)}
+    @lru_cache(None)
+    def complete(t,mask):
+        C=machines[t]
+        work=[(mask,0)]
+        seen=set(work)
+        ends=set()
+        for f,tag in work:
+            for g,new in C.steps(f):
+                flags=tag|new
+                if not g:
+                    ends.add(flags)
+                    if flags==3:return (3,)
+                state=g,flags
+                if state not in seen:
+                    seen.add(state)
+                    work.append(state)
+        return tuple(ends)
+    for a in range(1,d):
+        for b in range(1,a+1):
+            cells=[[] for _ in range(a*b)]
+            for tag,n in enumerate((i,j),1):
+                for p in forms(n):
+                    for x,y in product(range(a),range(b)):
+                        mid=right=bottom=0
+                        for u,v in p:
+                            s,r=x+u,y+v
+                            if s>=a and r>=b:break
+                            if s>=a:right|=1<<((s-a)*b+r)
+                            elif r>=b:bottom|=1<<((r-b)*a+s)
+                            else:mid|=1<<(r*a+s)
+                        else:
+                            if mid:
+                                k=(mid&-mid).bit_length()-1
+                                cells[k].append((mid,right,bottom,tag))
+            def dfs(uncovered,R,B,flags):
+                nonlocal calls
+                calls+=1
+                if cap and calls>cap:raise OverflowError
+                if not uncovered:
+                    return any((flags|r|s)==3 for r in complete(b,R) for s in complete(a,B))
+                k=(uncovered&-uncovered).bit_length()-1
+                for mid,right,bottom,tag in cells[k]:
+                    if mid&~uncovered or right&R or bottom&B:continue
+                    if dfs(uncovered^mid,R|right,B|bottom,flags|tag):return True
+                return False
+            if dfs((1<<(a*b))-1,0,0,0):return None
+    return calls
+
+def void_test(i,j,kind,d,whole,limit=200000,trace=False):
+    C=Columns(i,j,d,not whole)
+    s=C.stride;full=C.full;first=(1<<s)-1
+    gaps=[[]for _ in range(d)]
+    for t in range(1,d-int(whole)):
+        bit=1<<t
+        if kind&1:gaps[t].append(bit)
+        if kind&2:
+            gaps[t].append(bit|(bit<<s))
+            if not whole or t+1<d-1:gaps[t].append(bit|(bit<<1))
+    def exclusion(m):
+        z=m|(m<<1)|(m>>1)
+        return z|(z<<s)
+    states=[(0,0,0,0,0)]
+    seen=set(states)
+    for mask,ban,old,types,dist in states:
+        def extra(f,b,H,T,k):
+            rec=(f>>s,(b&~f)>>s,H>>s,T,min(dist+1,d-1))
+            if rec not in seen:
+                if limit and len(seen)>=limit:raise OverflowError
+                states.append(rec);seen.add(rec)
+            for v in range(k,len(C.below)):
+                a=C.below[v]
+                if not a&f:extra(f|a,b,H,T,v+1)
+        def fill(f,b,H,T):
+            left=full&~f
+            if not left:
+                if not f>>s and not H and dist+1>=d and (not whole or T==3):
+                    return True
+                extra(f,b,H,T,0)
+                return False
+            p=(left&-left).bit_length()-1
+            for a,m in C.at[p]:
+                if not a&f and fill(f|a,b,H,T|m):return True
+            if dist:
+                for a in gaps[p]:
+                    if not a&(f|b) and fill(f|a,b|exclusion(a),H|a,T):return True
+            return False
+        if fill(mask,ban,old,types):return None
+    return len(seen)
+
+def doubled(i,j,slope,depth,halo,cap=None):
+    # In the lattice of blocks, the exposed band is
+    #     0 <= v = Y + slope * X < depth.
+    # Sweep from smaller X to larger X. Keep halo extra layers to detect
+    # some collisions below the band, without requiring those layers filled.
+    tiles=set()
+    for code in (i,j):
+        for piece in forms(code):
+            for dx,dy in product(range(2),repeat=2):
+                coords=[]
+                for x,y in piece:
+                    X,r=divmod(x+dx,2)
+                    Y,s=divmod(y+dy,2)
+                    coords.append((X,Y+slope*X,r+2*s))
+                top=min(v for x,v,k in coords)
+                for gap in range(depth):
+                    kept=[(x,v-top+gap,k) for x,v,k in coords if v-top+gap<depth+halo]
+                    least=min(x for x,v,k in kept if v<depth)
+                    tiles.add(tuple(sorted((x-least,4*v+k)for x,v,k in kept)))
+    pad=-min(x for p in tiles for x,r in p)
+    right=max(x for p in tiles for x,r in p)
+    size=max(4*depth,1+max(r for p in tiles for x,r in p))
+    masks=[set()for _ in range(4*depth)]
+    for p in tiles:
+        m=sum(1<<((x+pad)*size+r)for x,r in p)
+        for x,r in p:
+            if not x and r<4*depth:
+                masks[r].add((m,any(t<4 for u,t in p)))
+    need=(1<<(4*depth))-1
+    shift=pad*size
+    check=sum(need<<(shift+size*j) for j in range(right+1))
+    todo=[(0,False)]
+    reached=set(todo)
+    calls=0
+    def complete(occ,hit):
+        nonlocal calls
+        calls+=1
+        if cap and calls>cap:raise OverflowError
+        free=need&~(occ>>shift)
+        if free:
+            r=(free&-free).bit_length()-1
+            if r%4==0:
+                block=15<<(shift+r)
+                if not block&occ and complete(occ|block,hit):return True
+            for z,top in masks[r]:
+                if not z&occ and complete(occ|z,hit or top):return True
+        else:
+            future=occ>>size
+            if hit and not future&check:return True
+            state=(future,hit)
+            if state not in reached:
+                reached.add(state)
+                todo.append(state)
+        return False
+    for occ,flag in todo:
+        if complete(occ,flag):return 0
+    return len(todo)
+
+EXPECTED={('C1', 'no'): 114, ('C2a', 'no'): 120, ('C3', 'no'): 57, ('C4', 'no'): 72, ('C2o', 'no'): 77, ('L', 'no'): 81, ('R', 'no'): 16, ('M', 'no'): 27, ('D', 'no'): 26, ('MD', 'no'): 22, ('S2', 'no'): 94, ('C3', 'yes'): 28, ('C1', 'yes'): 22, ('C2a', 'yes'): 17, ('C2o', 'yes'): 5, ('C4', 'yes'): 9, ('L', 'yes'): 4, ('S2', 'yes'): 7}
+
+# Read both accompanying CSV files. A note on the bounds: the searches
+# below have no cutoff on the long dimension. A nonzero return from
+# void_test and doubled means the entire finite graph has been exhausted.
+import csv
+from collections import defaultdict, Counter
+from pathlib import Path
+from sys import argv
+from time import time
+
+def corners(i,j,k,d,t,side):
+    # When the shorter side is small, test all lengths in both
+    # nonequivalent orientations of the notch, where applicable.
+    assert 2<=t<=d
+    for h in range(2,d+1):
+        if all((w*h-HOLES[k])%6 for w in range(6)):
+            continue
+        machine=Columns(i,j,h,False)
+        for left,right in ENDS[k]:
+            assert machine.exact(left,right) is False
+    # At larger sizes a single necessary edge test suffices in these cases.
+    swap=side==3
+    side=1 if swap else side
+    possible=Columns(i,j,t,True).strip(side,d+1,swap=swap)
+    edge=[set(range(6)) for _ in range(3)]
+    edge[side]=possible
+    assert not viable(edge,k)
+
+def l_or_rectangle(i,j,d,L):
+    assert open_strips(i,j,d,None)
+    if L:
+        assert bend(i,j,d)>0
+    else:
+        for h in range(2,d):
+            assert Columns(i,j,h,False).exact(0,0) is False
+
+def negative(row):
+    i,j=int(row['first']),int(row['second'])
+    kind=row['table']
+    d=int(row['depth'])
+    assert d>=1
+    if kind in CORNER:
+        corners(i,j,CORNER.index(kind),d,int(row['strip']),int(row['edge']))
+    elif kind in ('L','R'):
+        l_or_rectangle(i,j,d,kind=='L')
+    elif kind in ('M','D','MD'):
+        case=('M','D','MD').index(kind)+1
+        for h in range(2,d):
+            assert void_test(i,j,case,h,True,None)
+        assert void_test(i,j,case,d,False,None)
+    elif kind=='S2':
+        assert doubled(i,j,int(row['slope']),d,int(row['extra']))
+    else:
+        raise ValueError(kind)
+
+def positive(row,pieces):
+    i,j=int(row['first']),int(row['second'])
+    w,h=int(row['width']),int(row['height'])
+    kind=row['table']
+    assert len(pieces)==int(row['pieces'])
+    assert {t for t,q in pieces}=={i,j}
+    cells=set()
+    for t,p in pieces:
+        assert len(p)==len(set(p))==6 and cells.isdisjoint(p)
+        u,v=map(min,zip(*p))
+        assert tuple(sorted((x-u,y-v)for x,y in p)) in forms(t)
+        cells.update(p)
+    assert tuple(map(min,zip(*cells)))==(0,0)
+    assert tuple(map(max,zip(*cells)))==(w-1,h-1)
+    full=set(product(range(w),range(h)))
+    gap=full-cells
+    if kind in CORNER:
+        assert gap<=set(product((0,w-1),(0,h-1))) and len(gap)==HOLES[CORNER.index(kind)]
+        if len(gap)==2:
+            (x,y),(a,b)=gap
+            assert (x!=a and y!=b)==(kind=='C2o')
+    elif kind=='L':
+        assert gap
+        X,Y=map(set,zip(*gap))
+        assert gap==set(product(X,Y))
+        assert X==set(range(len(X))) or X==set(range(w-len(X),w))
+        assert Y==set(range(len(Y))) or Y==set(range(h-len(Y),h))
+    elif kind=='S2':
+        blocks={(x//2,y//2) for x,y in cells}
+        assert len(blocks)*4==len(cells)
+    elif kind=='R':
+        assert not gap
+    else:
+        raise ValueError(kind)
+    seen={min(cells)}
+    queue=list(seen)
+    for x,y in queue:
+        for c in ((x+1,y),(x-1,y),(x,y+1),(x,y-1)):
+            if c in cells and c not in seen:
+                seen.add(c);queue.append(c)
+    assert seen==cells
+    if row['previous']!='?':
+        assert len(pieces)<int(row['previous'])
+
+CORNER=('C1','C2o','C2a','C3','C4')
+def main():
+    if not __debug__:
+        raise RuntimeError('Please run with assertions enabled, without -O.')
+    base=Path(__file__).resolve().parent
+    def read(suffix):
+        path=base/('Manas-Agarwal-Hexomino-'+suffix+'.csv')
+        with path.open(encoding='utf-8-sig',newline='') as f:
+            yield from csv.DictReader(f)
+    def key(r):
+        i,j=int(r['first']),int(r['second'])
+        assert 1<=i<j<=35
+        return r['table'],i,j
+    tasks={}
+    for row in read('results'):
+        k=key(row)
+        assert k not in tasks and row['result'] in ('no','yes')
+        tasks[k]=row
+    shapes=defaultdict(list)
+    for r in read('placements'):
+        k=key(r)
+        assert int(r['piece'])==1+len(shapes[k])
+        p=[(int(r['x'+str(t)]),int(r['y'+str(t)]))for t in range(1,7)]
+        shapes[k].append((int(r['shape']),p))
+    assert set(shapes)=={k for k,r in tasks.items() if r['result']=='yes'}
+    assert Counter((k[0],r['result']) for k,r in tasks.items())==EXPECTED
+    counts=Counter()
+    at=time()
+    for k,row in tasks.items():
+        if row['result']=='no':
+            assert row['previous']=='?'
+            negative(row)
+        else:positive(row,shapes[k])
+        counts[k[0],row['result']]+=1
+    for t,v in sorted(counts.items()):print(t[0],t[1],v)
+    print('Verified',len(tasks),'entries with',sum(map(len,shapes.values())),
+          'placements in',round(time()-at,2),'seconds.')
+
+if __name__=='__main__':main()
