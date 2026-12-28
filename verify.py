@@ -12,6 +12,7 @@ CORE = [
     "solids/pentacubes/tiling-checks.py",
     "boards/knight-tours/knight-paths.py",
     "numbers/odd-triangular/check.py",
+    "numbers/prime-subset-sums/check.py",
     "numbers/digit-frequencies/check.py",
     "puzzles/disko/check.py",
     "tilings/common-figures/check.py",
