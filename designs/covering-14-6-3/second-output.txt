@@ -1,0 +1,34 @@
+Signature types 28
+Center 1 choices 32104 simultaneous 0
+Center 2 choices 32048 simultaneous 0
+Center 3 choices 40262 simultaneous 0
+Center 4 choices 44568 simultaneous 0
+Center 5 choices 58200 simultaneous 0
+Center 6 choices 65064 simultaneous 0
+Center 7 choices 37800 simultaneous 0
+Center 8 choices 40479 simultaneous 0
+Center 9 choices 48308 simultaneous 0
+Center 10 choices 34678 simultaneous 16
+Center 11 choices 37852 simultaneous 0
+Center 12 choices 30989 simultaneous 0
+Center 13 choices 24220 simultaneous 0
+Center 14 choices 66570 simultaneous 0
+Center 15 choices 39255 simultaneous 0
+Center 16 choices 52806 simultaneous 0
+Center 17 choices 36924 simultaneous 0
+Center 18 choices 25467 simultaneous 0
+Center 19 choices 36768 simultaneous 0
+Center 20 choices 48720 simultaneous 0
+Center 21 choices 66570 simultaneous 0
+Center 22 choices 52836 simultaneous 0
+Center 23 choices 50568 simultaneous 0
+Center 24 choices 39225 simultaneous 0
+Center 25 choices 52806 simultaneous 0
+Center 26 choices 49296 simultaneous 0
+Center 27 choices 39408 simultaneous 0
+Center 28 choices 23328 simultaneous 0
+Center 29 choices 25674 simultaneous 0
+Center 30 choices 25644 simultaneous 0
+Initial choices 1258437
+16 systems with 24 blocks and 2 uncovered triples
+All cases excluded.
