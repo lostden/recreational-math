@@ -55,6 +55,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Six sets in two rows](geometry/two-row-polyvenns/six/) | Run `python check6.py` to check the counterexample. The optional `moves.cpp` and `recount.py` give and independently check the lower bound |
 | [Two-row polyomino Venn diagrams](geometry/two-row-polyvenns/) | Two C++20 searches count the five-set cases. Separate programs enumerate smaller cases by direct shape and labeling searches |
 | [Different triangle areas in a fan](geometry/distinct-triangle-areas/) | The proof is on paper. `python check.py` checks arc counts and fans by integer arithmetic |
+| [Cyclic strip colorings](geometry/cyclic-strip-colorings/) | Run `python stripe.py` for the exact endpoints and `python ellipse.py` for an independent test over all angles for each chosen input |
 | [Nested simplices](geometry/nested-simplices/) | The proof is self-contained. `python check.py` checks 121,114 indicator cases and 686 sharp limiting examples using integers |
 | [Non-empty strips](geometry/non-empty-strips/) | The proof uses no computer. `python check.py` illustrates the projection gaps and selection counts |
 | [Heilbronn triangle problem](geometry/heilbronn/) | Run `python3 angleaudit.py` for 1,141 hull cases. The formal proofs build in the linked Lean project |
