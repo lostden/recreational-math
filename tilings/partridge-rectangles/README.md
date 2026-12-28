@@ -4,7 +4,7 @@
 
 [Illustrated proof](Manas-Agarwal-Partridge-rectangles.pdf) · [All 502 cases](Manas-Agarwal-Partridge-cases.csv) · [Placements](Manas-Agarwal-Partridge-placements.csv)
 
-Patrick Hamlyn and Erich Friedman asked for the other rectangles of Partridge number below eight in [Open Question 1 of *Partridge Numbers*](https://erich-friedman.github.io/papers/partridge/partridge.html). Their paper and [Math Magic, August 2002](https://erich-friedman.github.io/mathmagic/0802.html) give the earlier examples, including 8 by 3. The result here is that the list is complete.
+Patrick Hamlyn and Erich Friedman asked for the other rectangles of Partridge number below eight in [Open Question 1 of *Partridge Numbers*](https://erich-friedman.github.io/papers/partridge/partridge.html). All six examples were already known. See [Math Magic, August 2002](https://erich-friedman.github.io/mathmagic/0802.html) for the earlier work of Bill Cutler, Patrick Hamlyn and others, including the 8 by 3 packing. I have classified this entry as an independent verification of a known result. The two searches and the finite reduction below check completeness.
 
 | Partridge number | Ratio of long side to short side |
 | ---: | --- |
