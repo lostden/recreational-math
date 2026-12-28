@@ -4,6 +4,8 @@
 
 Manas Agarwal with OpenAI Codex
 
+Leaps in Bounds [accepted all 12 proofs](https://github.com/daniel-munro/leaps-in-bounds/pull/975) and [recorded their verification](https://github.com/daniel-munro/leaps-in-bounds/pull/976) on 28 December 2026. See [the bound at order 65](https://leapsinbounds.org/constants/hadamard-maxdet-65/) and [Manas Agarwal’s contributor page](https://leapsinbounds.org/contributors/lostden/).
+
 How large can the absolute determinant of an n by n matrix of signs be? The Barba bound for odd n is √(2n − 1) times (n − 1) raised to (n − 1)/2. Equality requires 2n − 1 to be a square. The argument here forces a quantitative gap for orders 65, 69, 73, 77, 81, 89, 93, 97, 101, 105, 109 and 117. These are upper bounds. The exact maximum in each case is a separate question.
 
 After switching signs, subtract (n − 1)I + J from the two Gram matrices. I call a row or column regular if its error vector is zero. Differences of regular columns are perpendicular to each error row. Projecting away those differences forces enough error to increase the sum of squared eigenvalues. This improves the input to the [spectral product inequality formalized by pinetail-a](https://github.com/daniel-munro/leaps-in-bounds/blob/ccfcb2bb/formal/LeapsInBounds/Proofs/HadamardMaxdetUpper.lean).

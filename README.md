@@ -13,7 +13,9 @@ I collect problems where a drawing, a short argument or a finite search can sett
 
 ## Published contributions
 
-[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **58 new bounds**. The project checked all 58 proofs in Lean.
+[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **70 new bounds**. The project checked all 70 proofs in Lean.
+
+Fill a 65 by 65 matrix with 1s and −1s. The [new upper bound on its absolute determinant](https://leapsinbounds.org/constants/hadamard-maxdet-65/) is about 0.58% smaller. The [same argument](matrices/determinant-bounds/) works for 11 other sizes. [All 12 proofs](https://github.com/daniel-munro/leaps-in-bounds/pull/975) use both the row and the column inner products.
 
 For the Heilbronn triangle problem, one [estimate for an integral](geometry/heilbronn/) gives 28 tighter upper bounds for [points in a triangle](https://leapsinbounds.org/families/heilbronn-triangle/) and 27 for [points in a square](https://leapsinbounds.org/families/heilbronn-square/). The [55 accepted proofs](https://github.com/daniel-munro/leaps-in-bounds/pull/973) leave the exact values open.
 
