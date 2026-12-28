@@ -45,6 +45,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Equal digit frequencies](numbers/digit-frequencies/) | The Python script tests endpoints and consistency. The C# listings enumerate the root intervals. The two tables separate full counts and ranges. |
 | [Mike Keith’s integer conjectures](numbers/keith-conjectures/) | `python audit.py` checks the palindrome logs and shorter searches. The full search uses Clang. `python weights.py` uses python-flint and rebuilds the counts for 900 repdigits. |
 | [Polyomino Venn diagrams](geometry/polyvenn-rectangles/) | Run `python check.py` for the block conditions, exact labels and one simple boundary per set. The general proof is in the note |
+| [Two-row polyomino Venn diagrams](geometry/two-row-polyvenns/) | Two C++20 searches count the five-set cases. Separate programs enumerate smaller cases by direct shape and labeling searches |
 | [Non-empty strips](geometry/non-empty-strips/) | The proof uses no computer. `python check.py` illustrates the projection gaps and selection counts |
 | [Heilbronn triangle problem](geometry/heilbronn/) | Run `python3 angleaudit.py` for 1,141 hull cases. The formal proofs build in the linked Lean project |
 | [C(16,6,3) ≥ 37](designs/covering-16-6-3/) | Run the C++20 enumerator, `isolate16.py` and either agreement check in the linked instructions |
