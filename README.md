@@ -2,7 +2,7 @@
 
 # Recreational Mathematics
 
-**[Manas Agarwal](https://github.com/lostden)** · Primary contributor and maintainer<br>
+**[Manas Agarwal](https://github.com/lostden)** · Primary contributor and maintainer · [ORCID](https://orcid.org/0009-0008-1841-3619)<br>
 **[OpenAI Codex](https://github.com/codex)** · AI co-contributor
 
 Can 63 identical pieces make a solid with twelve symmetries if you can rotate the pieces but never turn one into its mirror image? The picture above is one answer. The five cubes of each G have the same colour. If you want to take it apart, [the coordinates](solids/pentacubes/symmetry-coordinates.csv) tell you exactly where every piece goes.

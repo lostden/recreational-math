@@ -1,6 +1,6 @@
 # Contributors and reuse
 
-**[Manas Agarwal](https://github.com/lostden)** is the primary contributor and maintainer. I directed the project, set the criteria for submissions and verification, and organized the public collection.
+**[Manas Agarwal](https://github.com/lostden)** ([ORCID iD 0009-0008-1841-3619](https://orcid.org/0009-0008-1841-3619)) is the primary contributor and maintainer. I directed the project, set the criteria for submissions and verification, and organized the public collection.
 
 **[OpenAI Codex](https://github.com/codex)** is the AI co-contributor. I used Codex to search for constructions, develop arguments, write and run programs, prepare diagrams and draft the mathematical notes. The individual papers describe its role in more detail. I am responsible for maintaining the collection and correcting mistakes.
 
