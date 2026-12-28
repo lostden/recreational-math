@@ -71,6 +71,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Map folding](tilings/map-folding/) | Run `python check.py` for the arithmetic and example. The README links the pinned Lean proofs and replay instructions. |
 | [Pentacubes in 31 symmetry classes](tilings/pentacube-symmetries/) | `python zed.py` checks Z under BC10. `python auditall.py --lists` checks all examples and minimum lists. The directory gives three full replay commands |
 | [An odd cake for R](tilings/odd-pentacube-cakes/) | Run `python cakecheck.py` and `python leastcake.py`. A separate SAT calculation is included for all 5,314 smaller candidates |
+| [Odd box for A and G](tilings/odd-pentacube-boxes/a-and-g/) | `python check.py` verifies all 585 cells. With `python-sat`, run `python exclude.py` and `python grouped.py` to exclude 5 × 9 × 11 |
 | [G and R, both hands](tilings/odd-pentacube-boxes/g-and-r/) | `python check.py` verifies six boxes and two exchanges. With `python-sat`, run `python exclude.py` and `python ordinary.py` for the lower bounds |
 | [Odd box for A and R](tilings/odd-pentacube-boxes/) | Run `python checkbox.py` to check the tiling and exclude smaller dimensions, then `python findar.py` to reproduce the placements |
 | [Full cubic symmetry](tilings/full-symmetry-pentacubes/) | Run `python repeat.py` for the 23 examples, then compile the enumerators and run `python repeat.py minima` and `python repeat.py others` for the exclusions |
