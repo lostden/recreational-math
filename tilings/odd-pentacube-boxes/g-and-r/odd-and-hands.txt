@@ -1,0 +1,41 @@
+G (2, 2, 50) 576 placements
+G (2, 2, 50) UNSAT 3 conflicts in 0.02 s
+G (2, 4, 25) 1404 placements
+G (2, 4, 25) UNSAT 11 conflicts in 0.04 s
+G (2, 5, 20) 1548 placements
+G (2, 5, 20) UNSAT 1906 conflicts in 0.2 s
+G (2, 10, 10) 1728 placements
+G (2, 10, 10) UNSAT 2159 conflicts in 0.25 s
+G (4, 5, 10) 2988 placements
+G (4, 5, 10) UNSAT 16816 conflicts in 2.18 s
+G (5, 5, 8) 3168 placements
+G (5, 5, 8) UNSAT 4062 conflicts in 0.98 s
+G' + R is the only relative choice of hands compatible with the 40-piece entry.
+G (5, 5, 9) 3648 placements
+G (5, 5, 9) UNSAT 2319 conflicts in 0.32 s
+G (5, 7, 7) 4176 placements
+G (5, 7, 7) UNSAT 158937 conflicts in 20.27 s
+G (5, 5, 11) 4608 placements
+G (5, 5, 11) UNSAT 4547 conflicts in 1.02 s
+G (5, 7, 9) 5664 placements
+G (5, 7, 9) UNSAT 926893 conflicts in 215.2 s
+G (5, 5, 13) 5568 placements
+G (5, 5, 13) UNSAT 3970 conflicts in 1.52 s
+G (5, 5, 15) 6528 placements
+G (5, 5, 15) UNSAT 3610 conflicts in 1.19 s
+No smaller odd box for G and R.
+G' (5, 5, 9) 3648 placements
+G' (5, 5, 9) UNSAT 2180 conflicts in 0.3 s
+G' (5, 7, 7) 4176 placements
+G' (5, 7, 7) UNSAT 91342 conflicts in 12.82 s
+G' (5, 5, 11) 4608 placements
+G' (5, 5, 11) UNSAT 7735 conflicts in 1.26 s
+G' (5, 7, 9) 5664 placements
+G' (5, 7, 9) UNSAT 137625 conflicts in 19.4 s
+G' (5, 5, 13) 5568 placements
+G' (5, 5, 13) UNSAT 11041 conflicts in 2.87 s
+G' (5, 5, 15) 6528 placements
+G' (5, 5, 15) UNSAT 4531 conflicts in 1.65 s
+G' (5, 7, 11) 7152 placements
+G' (5, 7, 11) UNSAT 404434 conflicts in 54.71 s
+No smaller odd box for G' and R.

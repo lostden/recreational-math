@@ -1,0 +1,304 @@
+G' (2, 2, 5) 36 placements
+G' (2, 2, 5) UNSAT 4 conflicts in 0.01 s
+G' (2, 3, 5) 120 placements
+G' (2, 3, 5) UNSAT 2 conflicts in 0.01 s
+G' (2, 2, 10) 96 placements
+G' (2, 2, 10) UNSAT 3 conflicts in 0.01 s
+G' (2, 4, 5) 204 placements
+G' (2, 4, 5) UNSAT 22 conflicts in 0.01 s
+G' (2, 5, 5) 288 placements
+G' (2, 5, 5) UNSAT 110 conflicts in 0.02 s
+G' (2, 2, 15) 156 placements
+G' (2, 2, 15) UNSAT 3 conflicts in 0.01 s
+G' (2, 3, 10) 300 placements
+G' (2, 3, 10) UNSAT 15 conflicts in 0.01 s
+G' (2, 5, 6) 372 placements
+G' (2, 5, 6) UNSAT 116 conflicts in 0.01 s
+G' (3, 4, 5) 552 placements
+G' (3, 4, 5) UNSAT 43 conflicts in 0.02 s
+G' (2, 5, 7) 456 placements
+G' (2, 5, 7) UNSAT 645 conflicts in 0.04 s
+G' (2, 2, 20) 216 placements
+G' (2, 2, 20) UNSAT 3 conflicts in 0.01 s
+G' (2, 4, 10) 504 placements
+G' (2, 4, 10) UNSAT 12 conflicts in 0.01 s
+G' (2, 5, 8) 540 placements
+G' (2, 5, 8) UNSAT 369 conflicts in 0.03 s
+G' (4, 4, 5) 900 placements
+G' (4, 4, 5) UNSAT 539 conflicts in 0.06 s
+G' (2, 3, 15) 480 placements
+G' (2, 3, 15) UNSAT 15 conflicts in 0.02 s
+G' (2, 5, 9) 624 placements
+G' (2, 5, 9) UNSAT 1571 conflicts in 0.1 s
+G' (3, 5, 6) 984 placements
+G' (3, 5, 6) UNSAT 68 conflicts in 0.03 s
+G' (2, 2, 25) 276 placements
+G' (2, 2, 25) UNSAT 3 conflicts in 0.01 s
+G' (2, 5, 10) 708 placements
+G' (2, 5, 10) UNSAT 816 conflicts in 0.05 s
+G' (4, 5, 5) 1248 placements
+G' (4, 5, 5) UNSAT 2287 conflicts in 0.26 s
+G' (2, 5, 11) 792 placements
+G' (2, 5, 11) UNSAT 978 conflicts in 0.07 s
+G' (2, 2, 30) 336 placements
+G' (2, 2, 30) UNSAT 3 conflicts in 0.01 s
+G' (2, 3, 20) 660 placements
+G' (2, 3, 20) UNSAT 7 conflicts in 0.02 s
+G' (2, 4, 15) 804 placements
+G' (2, 4, 15) UNSAT 12 conflicts in 0.02 s
+G' (2, 5, 12) 876 placements
+G' (2, 5, 12) UNSAT 2386 conflicts in 0.14 s
+G' (2, 6, 10) 912 placements
+G' (2, 6, 10) UNSAT 314 conflicts in 0.03 s
+G' (3, 4, 10) 1332 placements
+G' (3, 4, 10) UNSAT 193 conflicts in 0.04 s
+G' (3, 5, 8) 1416 placements
+G' (3, 5, 8) UNSAT 177 conflicts in 0.05 s
+G' (4, 5, 6) 1596 placements
+G' (4, 5, 6) UNSAT 3366 conflicts in 0.5 s
+G' (2, 5, 13) 960 placements
+G' (2, 5, 13) UNSAT 2467 conflicts in 0.15 s
+G' (2, 2, 35) 396 placements
+G' (2, 2, 35) UNSAT 3 conflicts in 0.02 s
+G' (2, 5, 14) 1044 placements
+G' (2, 5, 14) UNSAT 4604 conflicts in 0.31 s
+G' (2, 7, 10) 1116 placements
+G' (2, 7, 10) UNSAT 2809 conflicts in 0.27 s
+G' (4, 5, 7) 1944 placements
+G' (4, 5, 7) UNSAT 6267 conflicts in 0.92 s
+G' (2, 3, 25) 840 placements
+G' (2, 3, 25) UNSAT 7 conflicts in 0.02 s
+G' (2, 5, 15) 1128 placements
+G' (2, 5, 15) UNSAT 3814 conflicts in 0.34 s
+G' (3, 5, 10) 1848 placements
+G' (3, 5, 10) UNSAT 159 conflicts in 0.05 s
+G' (5, 5, 6) 2208 placements
+G' (5, 5, 6) UNSAT 7524 conflicts in 0.82 s
+G' (2, 2, 40) 456 placements
+G' (2, 2, 40) UNSAT 3 conflicts in 0.02 s
+G' (2, 4, 20) 1104 placements
+G' (2, 4, 20) UNSAT 12 conflicts in 0.03 s
+G' (2, 5, 16) 1212 placements
+G' (2, 5, 16) UNSAT 2731 conflicts in 0.28 s
+G' (2, 8, 10) 1320 placements
+G' (2, 8, 10) UNSAT 1187 conflicts in 0.11 s
+G' (4, 4, 10) 2160 placements
+G' (4, 4, 10) UNSAT 717 conflicts in 0.1 s
+G' (4, 5, 8) 2292 placements
+G' (4, 5, 8) UNSAT 7798 conflicts in 0.87 s
+G' (2, 5, 17) 1296 placements
+G' (2, 5, 17) UNSAT 4899 conflicts in 0.37 s
+G' (2, 2, 45) 516 placements
+G' (2, 2, 45) UNSAT 3 conflicts in 0.02 s
+G' (2, 3, 30) 1020 placements
+G' (2, 3, 30) UNSAT 7 conflicts in 0.04 s
+G' (2, 5, 18) 1380 placements
+G' (2, 5, 18) UNSAT 4196 conflicts in 0.36 s
+G' (2, 6, 15) 1452 placements
+G' (2, 6, 15) UNSAT 175 conflicts in 0.04 s
+G' (2, 9, 10) 1524 placements
+G' (2, 9, 10) UNSAT 5004 conflicts in 0.47 s
+G' (3, 4, 15) 2112 placements
+G' (3, 4, 15) UNSAT 291 conflicts in 0.09 s
+G' (3, 5, 12) 2280 placements
+G' (3, 5, 12) UNSAT 159 conflicts in 0.06 s
+G' (3, 6, 10) 2364 placements
+G' (3, 6, 10) UNSAT 476 conflicts in 0.11 s
+G' (4, 5, 9) 2640 placements
+G' (4, 5, 9) UNSAT 13098 conflicts in 2.46 s
+G' (5, 6, 6) 2820 placements
+G' (5, 6, 6) UNSAT 40913 conflicts in 4.33 s
+G' (2, 5, 19) 1464 placements
+G' (2, 5, 19) UNSAT 5000 conflicts in 0.54 s
+ALL G' 56 below 40
+G (2, 2, 5) 36 placements
+G (2, 2, 5) UNSAT 4 conflicts in 0.0 s
+G (2, 3, 5) 120 placements
+G (2, 3, 5) UNSAT 2 conflicts in 0.01 s
+G (2, 2, 10) 96 placements
+G (2, 2, 10) UNSAT 3 conflicts in 0.0 s
+G (2, 4, 5) 204 placements
+G (2, 4, 5) UNSAT 29 conflicts in 0.01 s
+G (2, 5, 5) 288 placements
+G (2, 5, 5) UNSAT 76 conflicts in 0.01 s
+G (2, 2, 15) 156 placements
+G (2, 2, 15) UNSAT 3 conflicts in 0.0 s
+G (2, 3, 10) 300 placements
+G (2, 3, 10) UNSAT 10 conflicts in 0.01 s
+G (2, 5, 6) 372 placements
+G (2, 5, 6) UNSAT 81 conflicts in 0.01 s
+G (3, 4, 5) 552 placements
+G (3, 4, 5) UNSAT 48 conflicts in 0.02 s
+G (2, 5, 7) 456 placements
+G (2, 5, 7) UNSAT 302 conflicts in 0.04 s
+G (2, 2, 20) 216 placements
+G (2, 2, 20) UNSAT 3 conflicts in 0.01 s
+G (2, 4, 10) 504 placements
+G (2, 4, 10) UNSAT 11 conflicts in 0.01 s
+G (2, 5, 8) 540 placements
+G (2, 5, 8) UNSAT 277 conflicts in 0.02 s
+G (4, 4, 5) 900 placements
+G (4, 4, 5) UNSAT 516 conflicts in 0.05 s
+G (2, 3, 15) 480 placements
+G (2, 3, 15) UNSAT 10 conflicts in 0.02 s
+G (2, 5, 9) 624 placements
+G (2, 5, 9) UNSAT 276 conflicts in 0.03 s
+G (3, 5, 6) 984 placements
+G (3, 5, 6) UNSAT 44 conflicts in 0.03 s
+G (2, 2, 25) 276 placements
+G (2, 2, 25) UNSAT 3 conflicts in 0.01 s
+G (2, 5, 10) 708 placements
+G (2, 5, 10) UNSAT 345 conflicts in 0.04 s
+G (4, 5, 5) 1248 placements
+G (4, 5, 5) UNSAT 2128 conflicts in 0.28 s
+G (2, 5, 11) 792 placements
+G (2, 5, 11) UNSAT 514 conflicts in 0.05 s
+G (2, 2, 30) 336 placements
+G (2, 2, 30) UNSAT 3 conflicts in 0.01 s
+G (2, 3, 20) 660 placements
+G (2, 3, 20) UNSAT 6 conflicts in 0.02 s
+G (2, 4, 15) 804 placements
+G (2, 4, 15) UNSAT 11 conflicts in 0.02 s
+G (2, 5, 12) 876 placements
+G (2, 5, 12) UNSAT 432 conflicts in 0.05 s
+G (2, 6, 10) 912 placements
+G (2, 6, 10) UNSAT 279 conflicts in 0.04 s
+G (3, 4, 10) 1332 placements
+G (3, 4, 10) UNSAT 120 conflicts in 0.04 s
+G (3, 5, 8) 1416 placements
+G (3, 5, 8) UNSAT 138 conflicts in 0.05 s
+G (4, 5, 6) 1596 placements
+G (4, 5, 6) UNSAT 1918 conflicts in 0.27 s
+G (2, 5, 13) 960 placements
+G (2, 5, 13) UNSAT 796 conflicts in 0.08 s
+G (2, 2, 35) 396 placements
+G (2, 2, 35) UNSAT 3 conflicts in 0.01 s
+G (2, 5, 14) 1044 placements
+G (2, 5, 14) UNSAT 630 conflicts in 0.06 s
+G (2, 7, 10) 1116 placements
+G (2, 7, 10) UNSAT 755 conflicts in 0.08 s
+G (4, 5, 7) 1944 placements
+G (4, 5, 7) UNSAT 6408 conflicts in 1.08 s
+G (2, 3, 25) 840 placements
+G (2, 3, 25) UNSAT 6 conflicts in 0.03 s
+G (2, 5, 15) 1128 placements
+G (2, 5, 15) UNSAT 673 conflicts in 0.09 s
+G (3, 5, 10) 1848 placements
+G (3, 5, 10) UNSAT 201 conflicts in 0.08 s
+G (5, 5, 6) 2208 placements
+G (5, 5, 6) UNSAT 5531 conflicts in 0.93 s
+G (2, 2, 40) 456 placements
+G (2, 2, 40) UNSAT 3 conflicts in 0.01 s
+G (2, 4, 20) 1104 placements
+G (2, 4, 20) UNSAT 11 conflicts in 0.03 s
+G (2, 5, 16) 1212 placements
+G (2, 5, 16) UNSAT 3077 conflicts in 0.35 s
+G (2, 8, 10) 1320 placements
+G (2, 8, 10) UNSAT 462 conflicts in 0.06 s
+G (4, 4, 10) 2160 placements
+G (4, 4, 10) UNSAT 195 conflicts in 0.08 s
+G (4, 5, 8) 2292 placements
+G (4, 5, 8) UNSAT 5962 conflicts in 0.84 s
+G (2, 5, 17) 1296 placements
+G (2, 5, 17) UNSAT 2523 conflicts in 0.19 s
+G (2, 2, 45) 516 placements
+G (2, 2, 45) UNSAT 3 conflicts in 0.01 s
+G (2, 3, 30) 1020 placements
+G (2, 3, 30) UNSAT 6 conflicts in 0.03 s
+G (2, 5, 18) 1380 placements
+G (2, 5, 18) UNSAT 3265 conflicts in 0.35 s
+G (2, 6, 15) 1452 placements
+G (2, 6, 15) UNSAT 312 conflicts in 0.06 s
+G (2, 9, 10) 1524 placements
+G (2, 9, 10) UNSAT 1732 conflicts in 0.15 s
+G (3, 4, 15) 2112 placements
+G (3, 4, 15) UNSAT 101 conflicts in 0.06 s
+G (3, 5, 12) 2280 placements
+G (3, 5, 12) UNSAT 144 conflicts in 0.08 s
+G (3, 6, 10) 2364 placements
+G (3, 6, 10) UNSAT 607 conflicts in 0.13 s
+G (4, 5, 9) 2640 placements
+G (4, 5, 9) UNSAT 8575 conflicts in 1.37 s
+G (5, 6, 6) 2820 placements
+G (5, 6, 6) UNSAT 20169 conflicts in 2.71 s
+G (2, 5, 19) 1464 placements
+G (2, 5, 19) UNSAT 4436 conflicts in 0.44 s
+G (2, 2, 50) 576 placements
+G (2, 2, 50) UNSAT 3 conflicts in 0.01 s
+G (2, 4, 25) 1404 placements
+G (2, 4, 25) UNSAT 11 conflicts in 0.04 s
+G (2, 5, 20) 1548 placements
+G (2, 5, 20) UNSAT 1906 conflicts in 0.16 s
+G (2, 10, 10) 1728 placements
+G (2, 10, 10) UNSAT 2159 conflicts in 0.22 s
+G (4, 5, 10) 2988 placements
+G (4, 5, 10) UNSAT 16816 conflicts in 2.51 s
+G (5, 5, 8) 3168 placements
+G (5, 5, 8) UNSAT 4062 conflicts in 1.02 s
+G (2, 3, 35) 1200 placements
+G (2, 3, 35) UNSAT 6 conflicts in 0.03 s
+G (2, 5, 21) 1632 placements
+G (2, 5, 21) UNSAT 3405 conflicts in 0.35 s
+G (2, 7, 15) 1776 placements
+G (2, 7, 15) UNSAT 575 conflicts in 0.06 s
+G (3, 5, 14) 2712 placements
+G (3, 5, 14) UNSAT 98 conflicts in 0.07 s
+G (3, 7, 10) 2880 placements
+G (3, 7, 10) UNSAT 231 conflicts in 0.1 s
+G (5, 6, 7) 3432 placements
+G (5, 6, 7) UNSAT 41621 conflicts in 5.22 s
+G (2, 2, 55) 636 placements
+G (2, 2, 55) UNSAT 3 conflicts in 0.01 s
+G (2, 5, 22) 1716 placements
+G (2, 5, 22) UNSAT 2587 conflicts in 0.19 s
+G (2, 10, 11) 1932 placements
+G (2, 10, 11) UNSAT 2847 conflicts in 0.34 s
+G (4, 5, 11) 3336 placements
+G (4, 5, 11) UNSAT 24914 conflicts in 3.31 s
+G (5, 5, 9) 3648 placements
+G (5, 5, 9) UNSAT 2319 conflicts in 0.3 s
+G (2, 5, 23) 1800 placements
+G (2, 5, 23) UNSAT 3665 conflicts in 0.33 s
+G (2, 2, 60) 696 placements
+G (2, 2, 60) UNSAT 3 conflicts in 0.02 s
+G (2, 3, 40) 1380 placements
+G (2, 3, 40) UNSAT 6 conflicts in 0.03 s
+G (2, 4, 30) 1704 placements
+G (2, 4, 30) UNSAT 11 conflicts in 0.04 s
+G (2, 5, 24) 1884 placements
+G (2, 5, 24) UNSAT 5000 conflicts in 0.58 s
+G (2, 6, 20) 1992 placements
+G (2, 6, 20) UNSAT 251 conflicts in 0.06 s
+G (2, 8, 15) 2100 placements
+G (2, 8, 15) UNSAT 2029 conflicts in 0.19 s
+G (2, 10, 12) 2136 placements
+G (2, 10, 12) UNSAT 1630 conflicts in 0.2 s
+G (3, 4, 20) 2892 placements
+G (3, 4, 20) UNSAT 150 conflicts in 0.11 s
+G (3, 5, 16) 3144 placements
+G (3, 5, 16) UNSAT 98 conflicts in 0.14 s
+G (3, 8, 10) 3396 placements
+G (3, 8, 10) UNSAT 816 conflicts in 0.2 s
+G (4, 4, 15) 3420 placements
+G (4, 4, 15) UNSAT 709 conflicts in 0.16 s
+G (4, 5, 12) 3684 placements
+G (4, 5, 12) UNSAT 30129 conflicts in 5.12 s
+G (4, 6, 10) 3816 placements
+G (4, 6, 10) UNSAT 16076 conflicts in 2.92 s
+G (5, 6, 8) 4044 placements
+G (5, 6, 8) UNSAT 91735 conflicts in 13.34 s
+G (5, 7, 7) 4176 placements
+G (5, 7, 7) UNSAT 158937 conflicts in 22.29 s
+G (2, 5, 25) 1968 placements
+G (2, 5, 25) UNSAT 4288 conflicts in 0.79 s
+G (5, 5, 10) 4128 placements
+G (5, 5, 10) UNSAT 5860 conflicts in 1.6 s
+G (2, 2, 65) 756 placements
+G (2, 2, 65) UNSAT 3 conflicts in 0.03 s
+G (2, 5, 26) 2052 placements
+G (2, 5, 26) UNSAT 4547 conflicts in 0.54 s
+G (2, 10, 13) 2340 placements
+G (2, 10, 13) UNSAT 3621 conflicts in 0.46 s
+G (4, 5, 13) 4032 placements
+G (4, 5, 13) UNSAT 69875 conflicts in 8.37 s
+ALL G 95 below 54

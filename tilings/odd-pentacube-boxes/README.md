@@ -17,3 +17,5 @@ In this directory run `python checkbox.py` and then `python findar.py`. Both use
 The first line of [A-R.txt](A-R.txt) gives the lengths in layer, row and column order. Each subsequent line gives the piece type and the five cell coordinates. The line number after the header is the label in the drawing. The coordinate templates specify the hand unambiguously.
 
 I used OpenAI Codex as co-contributor to find the tiling, develop the parity proof, write the programs and draw the layers. The note, drawings and coordinates are CC BY 4.0. The code is MIT licensed.
+
+See also [the two smallest odd boxes for G and R](g-and-r/), including the 133-piece all-R box and two exchanges.
