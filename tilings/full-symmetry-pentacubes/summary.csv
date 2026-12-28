@@ -1,0 +1,30 @@
+pentacube,key,rule,minimum,excluded through,locally feasible,residuals
+E,P08m,both hands allowed,21,19,8,0
+J,P10m,both hands allowed,21,19,10,0
+I,I,rotations only,25,23,55,0
+L,L,rotations only,25,23,124,0
+Y,Y,rotations only,25,23,86,0
+P,P,rotations only,25,23,31,0
+N,N,rotations only,25,23,50,0
+E,P08,rotations only,25,23,42,0
+J,P10,rotations only,25,23,49,0
+V,V,rotations only,27,25,55,0
+M,P12,rotations only,27,25,2,0
+F,F,rotations only,33,31,233,0
+H,P16m,both hands allowed,33,31,149,1
+R,P20m,both hands allowed,33,31,186,3
+B,P13,rotations only,37,35,605,0
+Q,P15,rotations only,37,35,287,1
+G,P22m,both hands allowed,37,35,324,0
+A,P17,rotations only,39,37,348,1
+H,P16,rotations only,45,43,3882,1
+R,P20,rotations only,45,43,4518,3
+U,U,rotations only,51,49,33713,10
+K,P07,rotations only,51,49,143628,20
+S,P09m,both hands allowed,51,49,18609,10
+T,T,rotations only,,67,39380988,21
+W,W,rotations only,,59,221960,5
+Z,Z,rotations only,,65,2566052,13
+S,P09,rotations only,,67,1834302,5
+X,X,rotations only,,91,6625518,0
+G,P22,rotations only,,87,68978320,233

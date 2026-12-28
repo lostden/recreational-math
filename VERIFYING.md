@@ -70,6 +70,7 @@ A C# 12 console application on .NET 8 or newer also works. Add the individual li
 | [Pentacubes in 31 symmetry classes](tilings/pentacube-symmetries/) | `python zed.py` checks Z under BC10. `python auditall.py --lists` checks all examples and minimum lists. The directory gives three full replay commands |
 | [An odd cake for R](tilings/odd-pentacube-cakes/) | Run `python cakecheck.py` and `python leastcake.py`. A separate SAT calculation is included for all 5,314 smaller candidates |
 | [Odd box for A and R](tilings/odd-pentacube-boxes/) | Run `python checkbox.py` to check the tiling and exclude smaller dimensions, then `python findar.py` to reproduce the placements |
+| [Full cubic symmetry](tilings/full-symmetry-pentacubes/) | Run `python repeat.py` for the 23 examples, then compile the enumerators and run `python repeat.py minima` and `python repeat.py others` for the exclusions |
 | [Point-symmetric pentacubes](tilings/point-symmetric-pentacubes/) | Run `python seven.py` for F and `python compare.py` for the witnesses. The two C++20 searches and extension counts have separate instructions |
 | [Magic Heptominoes](tilings/magic-heptominoes/) | Run `python3 magic7.py` or compile `rectangle.cpp` as C++17 and run it with argument `7` |
 | [Consecutive primes in a 9 by 9 square](numbers/consecutive-prime-grid/) | `python small.py` checks the first possible start under the two general tests. Two C++17 checks reproduce the pandiagonal exclusion |
