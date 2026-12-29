@@ -1,5 +1,7 @@
 # Polyiamond pairs in six tables
 
+[George Sicherman’s heptiamond pentagons](https://sicherman.net/m7pent2/index.html) credits Manas Agarwal with help from OpenAI Codex for some of the pairs.
+
 **Manas Agarwal with OpenAI Codex**
 
 [Read the illustrated proofs](Manas-Agarwal-Polyiamond-pairs.pdf) · [Results](Manas-Agarwal-Polyiamond-results.csv) · [Placements](Manas-Agarwal-Polyiamond-placements.csv) · [Checker](Manas-Agarwal-Polyiamond-checks.txt)

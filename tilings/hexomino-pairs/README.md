@@ -1,5 +1,7 @@
 # Hexomino pairs in eleven tables
 
+[George Sicherman’s missing-corner table](https://sicherman.net/n6cor1pair/index.html) credits Manas Agarwal with help from OpenAI Codex for work on these pairs.
+
 **Manas Agarwal with OpenAI Codex**
 
 [Read the proofs and illustrated gallery](Manas-Agarwal-Hexomino-pairs.pdf) · [Results](Manas-Agarwal-Hexomino-results.csv) · [Placements](Manas-Agarwal-Hexomino-placements.csv) · [Checker](Manas-Agarwal-Hexomino-checks.txt)

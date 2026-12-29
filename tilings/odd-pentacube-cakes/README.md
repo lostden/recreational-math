@@ -1,5 +1,7 @@
 # An odd cake with 45 R pentacubes
 
+[George Sicherman’s table](https://sicherman.net/c5cake/index.html) credits Manas Agarwal, with OpenAI Codex, for the smaller R cake of 45 pieces.
+
 [Proof and five numbered layers](Manas-Agarwal-R-odd-cake.pdf) · [Coordinates](cake-R-5-45.txt) · [George Sicherman’s table](https://sicherman.net/c5cake/index.html)
 
 Manas Agarwal with OpenAI Codex

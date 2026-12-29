@@ -1,5 +1,7 @@
 # Covering the triples of 14 points with sets of six
 
+Leaps in Bounds cites this note for [C(14,6,3) ≥ 25](https://leapsinbounds.org/constants/covering-design-14-6-3/), [C(15,7,4) ≥ 54](https://leapsinbounds.org/constants/covering-design-15-7-4/) and [C(16,8,5) ≥ 108](https://leapsinbounds.org/constants/covering-design-16-8-5/). The existing 25-block construction closes the first case.
+
 **Manas Agarwal with OpenAI Codex · 28 December 2026**
 
 [Read the four-page note](Manas-Agarwal-Covering-14-6-3.pdf) · [Run the standalone proof](cover1463.cpp) · [Compare the two checks](#second-check)

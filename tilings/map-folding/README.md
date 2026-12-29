@@ -1,5 +1,9 @@
 # Counting folds in pairs and fours
 
+[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) lists the [36 upper bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/981) as attested. The [38 lower bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/996) passed its Lean verification. Both sets appear under constants with no bound in the registry’s literature.
+
+For the lower bounds I used the known 3 × 6 count of 2,016,432. Fixing the bottom square leaves 112,024 rooted orders. The proof checks the 152 prefixes at depth nine and every completion count, then varies the orientation and width in Tessera868’s inequalities. On a [7 × 18 map](https://leapsinbounds.org/constants/map-folding-7-18/) this gives at least 178,321,326,144,192 stacks. [Lean proof](https://github.com/daniel-munro/leaps-in-bounds/blob/main/formal/LeapsInBounds/Proofs/MapFoldingSixSeed.lean).
+
 **Manas Agarwal** with OpenAI Codex, 28 December 2026
 
 [Three-page note](Manas-Agarwal-Map-folding.pdf) · [All 36 bounds](bounds.csv) · [Inputs](inputs.csv) · [Submission](https://github.com/daniel-munro/leaps-in-bounds/pull/981) · [Pinned proofs and checker](https://github.com/lostden/leaps-in-bounds/tree/143d8ba3aa7870c47b6411651efcaec151104d2e)

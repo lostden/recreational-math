@@ -18,6 +18,26 @@ Please add the specific note, figure, table row or file and the commit you used.
 
 ## Published contributions
 
+### Leaps in Bounds · Ramsey numbers, map folding and covering designs
+
+The [contributor record](https://leapsinbounds.org/contributors/lostden/) distinguishes 167 new bounds from 76 entries for constants with no bound in the registry’s literature. Each entry links to its certificate. Manas Agarwal submitted the results with OpenAI Codex as AI co-contributor.
+
+- [60 Ramsey upper bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/995) build on calderaprime’s four-vertex calculation. The main count includes 53 three-color and five two-color entries. [R(10,13)](https://leapsinbounds.org/constants/ramsey-10-13/) and [R(10,15)](https://leapsinbounds.org/constants/ramsey-10-15/) are listed separately. These improve the registry’s certified values. Some literature inputs give stronger estimates.
+- [38 verified lower bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/996) use the known 3 × 6 count and Tessera868’s boundary-band inequalities. The [36 upper bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/981) are attested. All 74 fall in the separate section.
+- The site [cites two notes for four bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/1006). They give [C(14,6,3) ≥ 25](https://leapsinbounds.org/constants/covering-design-14-6-3/), [C(16,6,3) ≥ 37](https://leapsinbounds.org/constants/covering-design-16-6-3/), [C(15,7,4) ≥ 54](https://leapsinbounds.org/constants/covering-design-15-7-4/) and [C(16,8,5) ≥ 108](https://leapsinbounds.org/constants/covering-design-16-8-5/). The previously known construction with 25 blocks makes the first value exact. The four are source citations, separate from the certificate totals.
+
+### Patrick De Geest · World of Numbers
+
+Five plates credit Manas Agarwal and acknowledge OpenAI Codex. [70](https://www.worldofnumbers.com/won70.htm) concerns equal digit frequencies. [96](https://www.worldofnumbers.com/won96.htm) gives the extremal multipliers for all 362,880 arrangements of 1 through 9. [218](https://www.worldofnumbers.com/won218.htm) addresses Xinyao Chen’s question on strings of 5s followed by 6. [223](https://www.worldofnumbers.com/won223.htm) proves four conjectured answers by Chen. [229](https://www.worldofnumbers.com/won229.htm) explains the constants behind Tony Sand’s patterns.
+
+### George Jelliss · Jeepyjay Diary
+
+In [Second AI Email](https://jeepyjay.blogspot.com/2026/12/second-ai-email.html), George Jelliss mentions the non-intersecting knight paths and a stepped chessboard dissection. The signed text acknowledges OpenAI Codex. This is a diary mention. The diagrams are in the project files.
+
+### George Sicherman · New tilings
+
+Sicherman credits Manas Agarwal with OpenAI Codex for [four pentacube pair boxes](https://sicherman.net/c5box2/c5oddbox2.html), the [45-piece R cake](https://sicherman.net/c5cake/index.html), and a [tiling of the 133-piece R box](https://sicherman.net/c5box/c5oddbox.html) whose size was reported by Mike Reid. His [one-corner hexomino table](https://sicherman.net/n6cor1pair/index.html) and [heptiamond pentagon table](https://sicherman.net/m7pent2/index.html) also credit the pair solutions. The credits apply to work on these tables, not every result in them.
+
 ### Leaps in Bounds · Affine line arrangements
 
 On 28 December 2026, Leaps in Bounds [accepted](https://github.com/daniel-munro/leaps-in-bounds/pull/989) and [verified](https://github.com/daniel-munro/leaps-in-bounds/pull/990) three upper bounds for 10, 11 and 12 lines. The [three-page note](geometry/affine-line-sweeps/) builds on Deldor14’s earlier sweep model and points to the much smaller estimates in the project notes. OpenAI Codex developed the shorter record, formalized the argument and checked the numbers.

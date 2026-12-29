@@ -1,5 +1,7 @@
 # The smallest odd box for A and R
 
+[George Sicherman’s pair table](https://sicherman.net/c5box2/c5oddbox2.html) credits A + G, A + R, G + R and G + R′. His [single-piece table](https://sicherman.net/c5box/c5oddbox.html) distinguishes Mike Reid’s report of the 133-piece R box from my tiling of it. Both pages acknowledge OpenAI Codex.
+
 [Proof and nine layers](Manas-Agarwal-A-R-odd-box.pdf) · [Coordinates](A-R.txt) · [George Sicherman's table](https://sicherman.net/c5box2/c5oddbox2.html)
 
 Manas Agarwal with OpenAI Codex

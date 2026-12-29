@@ -1,5 +1,7 @@
 # At least 37 sets of six are needed on 16 points
 
+Leaps in Bounds cites this note for [C(16,6,3) ≥ 37](https://leapsinbounds.org/constants/covering-design-16-6-3/). This is a [literature entry](https://github.com/daniel-munro/leaps-in-bounds/pull/1006).
+
 **Manas Agarwal with OpenAI Codex · 28 December 2026**
 
 [Three-page proof](Manas-Agarwal-Covering-16-6-3.pdf) · [Five representative links](links16.txt) · [Agreement counts](agreement.txt)
