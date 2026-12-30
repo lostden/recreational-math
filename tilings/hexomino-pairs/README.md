@@ -1,6 +1,6 @@
 # Hexomino pairs in eleven tables
 
-[George Sicherman’s missing-corner table](https://sicherman.net/n6cor1pair/index.html) credits Manas Agarwal with help from OpenAI Codex for work on these pairs.
+George Sicherman credits Manas Agarwal with help from OpenAI Codex for both tilings and proofs of impossibility in all five missing-corner tables linked below (C1, C2o, C2a, C3 and C4). Several solvers contributed to the tables, including Adam Tareq.
 
 **Manas Agarwal with OpenAI Codex**
 

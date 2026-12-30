@@ -34,9 +34,17 @@ Five plates credit Manas Agarwal and acknowledge OpenAI Codex. [70](https://www.
 
 In [Second AI Email](https://jeepyjay.blogspot.com/2026/12/second-ai-email.html), George Jelliss mentions the non-intersecting knight paths and a stepped chessboard dissection. The signed text acknowledges OpenAI Codex. This is a diary mention. The diagrams are in the project files.
 
+### Jaap Scherphuis · Tantrix
+
+Neil O’Rourke found a three-loop solution of length 12 + 9 + 4 = 25 using the 14 three-colour tiles. [Jaap Scherphuis](https://www.jaapsch.net/puzzles/tantrix.htm) credits Manas Agarwal, with help from OpenAI Codex, with proving that 25 is optimal and finding all five solutions. Four are variations on O’Rourke’s arrangement. The fifth, pictured on the page, has lengths 9 + 8 + 8. [Proof and enumeration](puzzles/tantrix/)
+
 ### George Sicherman · New tilings
 
-Sicherman credits Manas Agarwal with OpenAI Codex for [four pentacube pair boxes](https://sicherman.net/c5box2/c5oddbox2.html), the [45-piece R cake](https://sicherman.net/c5cake/index.html), and a [tiling of the 133-piece R box](https://sicherman.net/c5box/c5oddbox.html) whose size was reported by Mike Reid. His [one-corner hexomino table](https://sicherman.net/n6cor1pair/index.html) and [heptiamond pentagon table](https://sicherman.net/m7pent2/index.html) also credit the pair solutions. The credits apply to work on these tables, not every result in them.
+Sicherman credits Manas Agarwal with OpenAI Codex for [four pentacube pair boxes](https://sicherman.net/c5box2/c5oddbox2.html), the [45-piece R cake](https://sicherman.net/c5cake/index.html), and a [tiling of the 133-piece R box](https://sicherman.net/c5box/c5oddbox.html) whose size was reported by Mike Reid. His [heptiamond pentagon table](https://sicherman.net/m7pent2/index.html) also credits the pair solutions.
+
+All five missing-corner tables credit Manas Agarwal with help from OpenAI Codex for tilings and proofs of impossibility. Adam Tareq is also credited for impossibility proofs. The tables cover contributions by several solvers. [Our results and checks](tilings/hexomino-pairs/)
+
+[One corner](https://sicherman.net/n6cor1pair/index.html) · [Two adjacent corners](https://sicherman.net/n6cor2apair/index.html) · [Two opposite corners](https://sicherman.net/n6cor2opair/index.html) · [Three corners](https://sicherman.net/n6cor3pair/index.html) · [Four corners](https://sicherman.net/n6cor4pair/index.html)
 
 ### Leaps in Bounds · Affine line arrangements
 
@@ -73,7 +81,7 @@ Keith reproduces the [11 × 11, 12 × 12, 13 × 13 and 19 × 19 diagrams](boards
 ### Erich Friedman · Math Magic
 
 * [Digit grids, June 2003](https://erich-friedman.github.io/mathmagic/0603.html) — Ulrich Schimke's common-divisor question and four grid entries.
-* [Cube dissections, July 2014](https://erich-friedman.github.io/mathmagic/0714.html) — a 177-piece dissection at side 17 and a counterexample at side 133, obtained by scaling George Sicherman's side-19 dissection.
+* [Cube dissections, July 2014](https://erich-friedman.github.io/mathmagic/0714.html) — Friedman credits the side-133 counterexample, obtained by scaling George Sicherman’s side-19 dissection, and proofs of optimality for the listed values of f through side 29. He also credits two upper bounds and nine lower bounds, including f(409) ≥ 24. [Full list and checks](math-magic/README.txt)
 * [Power grids, June 2011](https://erich-friedman.github.io/mathmagic/0611.html) — a lower bound of 42 billion rows and columns for a nontrivial powers-of-seven grid. Existence remains open.
 * [Square tilings, May 2020](https://erich-friedman.github.io/mathmagic/0520.html) — an infinite family of three-square tilings and a lower bound for 4-and-7 pairs. The [finite search](math-magic/pairs.md) excludes up to 167 pairs, so the verified bound is **at least 168 pairs**.
 

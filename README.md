@@ -35,14 +35,16 @@ George Sicherman credits my [two minimum pentomino rectangles and 56 impossibili
 
 In his [December 2026 update to *The Prime Queen Attacking Problem*](https://www.cadaeic.net/primeq.htm#:~:text=2026%20December%20Update), Mike Keith published four of my diagrams. On the 11 × 11 board the queen attacks **29** primes. On the 12 × 12 board it attacks **32**. Both scores reach the upper bound. [See all four boards and check the moves](boards/prime-queen/).
 
-These 28 distinct editor pages credit or mention the work. The five World of Numbers pages share two notes. I count each page once.
+These 33 pages from six editors credit or mention the work. I count each page once, even when it lists several results.
 
 | Editor | Pages |
 | --- | --- |
 | Patrick De Geest · World of Numbers | [70](https://www.worldofnumbers.com/won70.htm) · [96](https://www.worldofnumbers.com/won96.htm) · [218](https://www.worldofnumbers.com/won218.htm) · [223](https://www.worldofnumbers.com/won223.htm) · [229](https://www.worldofnumbers.com/won229.htm) |
 | George Jelliss · Jeepyjay Diary | [Knight paths and a dissection, mentioned in “Second AI Email”](https://jeepyjay.blogspot.com/2026/12/second-ai-email.html) |
 | George Sicherman · Odd boxes and cakes | [Four pentacube pairs](https://sicherman.net/c5box2/c5oddbox2.html) · [Mike Reid’s R box](https://sicherman.net/c5box/c5oddbox.html) · [R cake](https://sicherman.net/c5cake/index.html) |
-| George Sicherman · Other pairs | [Hexominoes with one corner missing](https://sicherman.net/n6cor1pair/index.html) · [Heptiamond pentagons](https://sicherman.net/m7pent2/index.html) |
+| Jaap Scherphuis · Tantrix | [Five ways to reach the maximum of 25 in the three-loop puzzle](https://www.jaapsch.net/puzzles/tantrix.htm) · [Enumeration](puzzles/tantrix/) |
+| George Sicherman · Hexomino pairs with missing corners | [One corner](https://sicherman.net/n6cor1pair/index.html) · [Two adjacent corners](https://sicherman.net/n6cor2apair/index.html) · [Two opposite corners](https://sicherman.net/n6cor2opair/index.html) · [Three corners](https://sicherman.net/n6cor3pair/index.html) · [Four corners](https://sicherman.net/n6cor4pair/index.html) |
+| George Sicherman · Heptiamonds | [Pairs tiling pentagons](https://sicherman.net/m7pent2/index.html) |
 | Mike Keith · Cadaeic.net | [The Prime Queen Attacking Problem](https://www.cadaeic.net/primeq.htm) |
 | Erich Friedman · Math Magic | [Digit grids](https://erich-friedman.github.io/mathmagic/0603.html) · [Cube dissections](https://erich-friedman.github.io/mathmagic/0714.html) · [Power grids](https://erich-friedman.github.io/mathmagic/0611.html) · [Square tilings](https://erich-friedman.github.io/mathmagic/0520.html) |
 | George Sicherman · Mixed solids | [Q and X](https://sicherman.net/c45odd2/) · [G and X](https://sicherman.net/c5odd2/) |
