@@ -34,6 +34,22 @@ Five plates credit Manas Agarwal and acknowledge OpenAI Codex. [70](https://www.
 
 In [Second AI Email](https://jeepyjay.blogspot.com/2026/12/second-ai-email.html), George Jelliss mentions the non-intersecting knight paths and a stepped chessboard dissection. The signed text acknowledges OpenAI Codex. This is a diary mention. The diagrams are in the project files.
 
+### Andrew Bayly · Isolated hexominoes
+
+[Andrew Bayly](https://andrewbayly.github.io/2025/05/08/isolated-hexomino-pair-rectangles.html) credits George Sicherman and Manas Agarwal, with help from OpenAI Codex for my contribution. In this puzzle, copies of the second hexomino must stay apart. Switching the two pieces changes the problem. [Drawings, case list and checks](tilings/isolated-hexominoes/)
+
+### Shyam Sunder Gupta · Can You Find
+
+Gupta credits Manas Agarwal with OpenAI Codex for two problems on one page. For [39](https://shyamsundergupta.net/canyoufind.htm#cyf39), the maximum number of distinct prime sums from ten primes is 422, or 412 if a sum needs at least two terms. The example on his page gives 279 or 269. A [later example](numbers/prime-subset-sums/) gives 284 or 274.
+
+For [41](https://shyamsundergupta.net/canyoufind.htm#cyf41), Gupta lists six [quadratic examples](numbers/twin-primes/). At 100,000 inputs the counts are 12,837 distinct twin-prime pairs using absolute values and 11,804 with a quadratic that stays positive. These are lower bounds.
+
+### George Sicherman · Hexomino pairs
+
+Sicherman credits Manas Agarwal with help from OpenAI Codex on six more tables. For L shapes, the results include four smaller tilings and 81 impossibility proofs. At scale two they include new and smaller examples and 94 impossibility proofs. The rectangle table distinguishes my exclusions in blue from Mike Reid’s in red. The three tables with holes credit 27, 26 and 22 exclusions respectively. [All eleven tables and checks](tilings/hexomino-pairs/)
+
+[L shapes](https://sicherman.net/n6l2/index.html) · [Rectangles](https://sicherman.net/n6rect2/index.html) · [Single-cell holes](https://sicherman.net/n6rect2holes/index.html) · [Domino holes](https://sicherman.net/n6rect2domholes/index.html) · [Either kind of hole](https://sicherman.net/n6rect2monodomholes/index.html) · [Scale 2](https://sicherman.net/n6scale2pair/index.html)
+
 ### Jaap Scherphuis · Tantrix
 
 Neil O’Rourke found a three-loop solution of length 12 + 9 + 4 = 25 using the 14 three-colour tiles. [Jaap Scherphuis](https://www.jaapsch.net/puzzles/tantrix.htm) credits Manas Agarwal, with help from OpenAI Codex, with proving that 25 is optimal and finding all five solutions. Four are variations on O’Rourke’s arrangement. The fifth, pictured on the page, has lengths 9 + 8 + 8. [Proof and enumeration](puzzles/tantrix/)
