@@ -44,6 +44,8 @@ Gupta credits Manas Agarwal with OpenAI Codex for two problems on one page. For 
 
 For [41](https://shyamsundergupta.net/canyoufind.htm#cyf41), Gupta lists six [quadratic examples](numbers/twin-primes/). At 100,000 inputs the counts are 12,837 distinct twin-prime pairs using absolute values and 11,804 with a quadratic that stays positive. These are lower bounds.
 
+In his [31 December 2026 news update](https://shyamsundergupta.net/whatisnew.htm), Gupta names Rahid Zaman, Alan Zimmermann and Manas Agarwal for contributions to 39 and credits Manas Agarwal for improving the counts in 41. I count that announcement once, including the copy on his home page.
+
 ### George Sicherman · Hexomino pairs
 
 Sicherman credits Manas Agarwal with help from OpenAI Codex on six more tables. For L shapes, the results include four smaller tilings and 81 impossibility proofs. At scale two they include new and smaller examples and 94 impossibility proofs. The rectangle table distinguishes my exclusions in blue from Mike Reid’s in red. The three tables with holes credit 27, 26 and 22 exclusions respectively. [All eleven tables and checks](tilings/hexomino-pairs/)

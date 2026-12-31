@@ -35,7 +35,7 @@ George Sicherman credits my [two minimum pentomino rectangles and 56 impossibili
 
 In his [December 2026 update to *The Prime Queen Attacking Problem*](https://www.cadaeic.net/primeq.htm#:~:text=2026%20December%20Update), Mike Keith published four of my diagrams. On the 11 × 11 board the queen attacks **29** primes. On the 12 × 12 board it attacks **32**. Both scores reach the upper bound. [See all four boards and check the moves](boards/prime-queen/).
 
-These 41 pages from eight editors credit or mention the work. I count each page once, even when it lists several results.
+These 42 pages from eight editors credit or mention the work. I count each page once, even when it lists several results. The total includes a diary entry and a news announcement.
 
 | Editor | Pages |
 | --- | --- |
@@ -44,7 +44,7 @@ These 41 pages from eight editors credit or mention the work. I count each page 
 | George Sicherman · Odd boxes and cakes | [Four pentacube pairs](https://sicherman.net/c5box2/c5oddbox2.html) · [Mike Reid’s R box](https://sicherman.net/c5box/c5oddbox.html) · [R cake](https://sicherman.net/c5cake/index.html) |
 | Jaap Scherphuis · Tantrix | [Five ways to reach the maximum of 25 in the three-loop puzzle](https://www.jaapsch.net/puzzles/tantrix.htm) · [Enumeration](puzzles/tantrix/) |
 | Andrew Bayly · Isolated hexominoes | [Isolated hexomino pair rectangles](https://andrewbayly.github.io/2025/05/08/isolated-hexomino-pair-rectangles.html) · [Placements and checks](tilings/isolated-hexominoes/) |
-| Shyam Sunder Gupta · Can You Find | [39, prime sums](https://shyamsundergupta.net/canyoufind.htm#cyf39) · [41, twin primes](https://shyamsundergupta.net/canyoufind.htm#cyf41) on the same page |
+| Shyam Sunder Gupta · Can You Find | [39, prime sums](https://shyamsundergupta.net/canyoufind.htm#cyf39) and [41, twin primes](https://shyamsundergupta.net/canyoufind.htm#cyf41) share a page. Gupta also mentions both in his [31 December 2026 announcement](https://shyamsundergupta.net/whatisnew.htm). |
 | George Sicherman · Other hexomino pair tables | [L shapes](https://sicherman.net/n6l2/index.html) · [Rectangles](https://sicherman.net/n6rect2/index.html) · [Single-cell holes](https://sicherman.net/n6rect2holes/index.html) · [Domino holes](https://sicherman.net/n6rect2domholes/index.html) · [Either kind of hole](https://sicherman.net/n6rect2monodomholes/index.html) · [Scale 2](https://sicherman.net/n6scale2pair/index.html) |
 | George Sicherman · Hexomino pairs with missing corners | [One corner](https://sicherman.net/n6cor1pair/index.html) · [Two adjacent corners](https://sicherman.net/n6cor2apair/index.html) · [Two opposite corners](https://sicherman.net/n6cor2opair/index.html) · [Three corners](https://sicherman.net/n6cor3pair/index.html) · [Four corners](https://sicherman.net/n6cor4pair/index.html) |
 | George Sicherman · Heptiamonds | [Pairs tiling pentagons](https://sicherman.net/m7pent2/index.html) |
