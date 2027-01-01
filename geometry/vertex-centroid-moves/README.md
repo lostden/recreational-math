@@ -4,6 +4,8 @@
 
 Manas Agarwal with OpenAI Codex
 
+[The Open Problems Project](https://topp.openproblem.net/p60) cites this preprint for the local move bound, an explicit radius and a path-following bound. The entry credits Yongjie Guan with solving the original problem. [See the accepted update and verification report.](https://github.com/edemaine/topp/pull/111)
+
 One vertex moves at a time along the line from the average of the other vertices through the vertex itself. The multiplier about that average is positive. The question on the original problem page is answered by Guan. This is a quantitative follow-up for the arithmetic centroid, with both inward and outward moves allowed.
 
 ## Results of the note
@@ -26,4 +28,4 @@ python example.py
 
 [example.py](example.py) certifies the example with exact inequalities. The endpoint change is multi-affine in eight corrections. In the box of radius $10^{-5}$ about the listed controls, the inverse-Jacobian iteration has initial correction below $10^{-7}$ and Lipschitz constant below $1/100$. The certificate also checks 11,264 signed determinants, accounting for 256 corners of the parameter box, 11 positions and four turns. For any one parameter, the position matrix changes by rank at most one. Each signed turn is therefore affine in that parameter, so vertex bounds extend to the whole box.
 
-The text and drawings are CC BY 4.0. Code is MIT licensed. I used OpenAI Codex as co-contributor on the mathematical development, implementation, verification, writing and diagrams. This is an unreviewed research note.
+The text and drawings are CC BY 4.0. Code is MIT licensed. I used OpenAI Codex as co-contributor on the mathematical development, implementation, verification, writing and diagrams. This preprint has not undergone journal peer review.

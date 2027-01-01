@@ -4,6 +4,8 @@
 
 Manas Agarwal with OpenAI Codex
 
+[The Open Problems Project](https://topp.openproblem.net/p58) cites this preprint under Partial and Related Results. The entry credits the strip criterion and the six-color result, which builds on the hexagonal coloring of Aichholzer and Perz. [See the accepted update and verification report.](https://github.com/edemaine/topp/pull/110)
+
 Ron Graham asked whether, for each triangle, one can color the plane with three colors so that no congruent copy has all three vertices the same color. This is a partial result. The general problem remains open.
 
 Give the strip $iw\le y<(i+1)w$ color $i\bmod k$. For a nonobtuse triangle with sides $1\ge b\ge c$ and $k\ge 3$, the note gives an exact criterion for the existence of a suitable width. For sides $1,1,c$ and three colors the answer is particularly simple.
@@ -37,4 +39,4 @@ The pair can give a monochromatic triangle after a translation exactly when it i
 
 The script reports 144 checks of the widths on the last page, 3,255 isosceles checks and 3,546 further comparisons, including 2,250 that admit the triangle. Each comparison includes every rotation for its particular input. The general claims rest on the proof.
 
-I used OpenAI Codex as co-contributor to develop the mathematics, prepare the note and write and run the checks. This is an unreviewed research note. Text and diagrams are CC BY 4.0. Code is MIT licensed.
+I used OpenAI Codex as co-contributor to develop the mathematics, prepare the note and write and run the checks. This preprint has not undergone journal peer review. Text and diagrams are CC BY 4.0. Code is MIT licensed.

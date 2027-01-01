@@ -18,6 +18,15 @@ Please add the specific note, figure, table row or file and the commit you used.
 
 ## Published contributions
 
+### The Open Problems Project · Computational geometry
+
+The project, edited by Erik D. Demaine, Joseph S. B. Mitchell and Joseph O’Rourke, cites two December 2026 preprints by Manas Agarwal. OpenAI Codex was my AI co-contributor on the arguments, code, checks and writing. Both entry histories list me among the contributors to the 31 December revisions.
+
+* [58 · Monochromatic triangles](https://topp.openproblem.net/p58) cites [How narrow should the strips be?](geometry/cyclic-strip-colorings/). I give a test for cyclic strips of equal width. Combining narrower strips with the hexagonal coloring of Oswin Aichholzer and Daniel Perz gives six colors whenever the shortest side is at least 0.05862 times the longest. Ron Graham’s general three-color question remains open. [Editorial review and merge](https://github.com/edemaine/topp/pull/110)
+* [60 · Transforming polygons via vertex-centroid moves](https://topp.openproblem.net/p60) cites [How many vertex-centroid moves are enough?](geometry/vertex-centroid-moves/). Yongjie Guan solved the reachability problem. For the arithmetic centroid, I improved the upper bound from $3dn$ to $dn+d$ positive moves for sufficiently close targets, where $n$ is the number of points and $d$ is the dimension. The entry also cites my explicit radius and bound for following a path. [Editorial review and merge](https://github.com/edemaine/topp/pull/111)
+
+Erik Demaine reports running both pairs of verification scripts and using GPT-6.3 Astra for a separate audit in the [review of 58](https://github.com/edemaine/topp/pull/110#pullrequestreview-6578710011) and the [review of 60](https://github.com/edemaine/topp/pull/111#pullrequestreview-6580864978). These are editorial checks for the project. Both papers remain preprints.
+
 ### Leaps in Bounds · Ramsey numbers, map folding and covering designs
 
 The [contributor record](https://leapsinbounds.org/contributors/lostden/) distinguishes 167 new bounds from 76 entries for constants with no bound in the registry’s literature. Each entry links to its certificate. Manas Agarwal submitted the results with OpenAI Codex as AI co-contributor.
