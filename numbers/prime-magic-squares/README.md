@@ -7,6 +7,8 @@ I constructed the following squares for [Carlos Rivera’s Puzzle 1294](https://
 * **Type A** uses 1 and the first n² − 1 odd primes.
 * **Type B** uses the first n² odd primes.
 
+Rivera posted my submission for the first five squares on [Puzzle 1294](https://www.primepuzzles.net/puzzles/puzz_1294.htm), including the [note](https://www.primepuzzles.net/puzzles/Pu%201294%20MA.pdf), the [checker](https://www.primepuzzles.net/puzzles/Pu1294%20MA.txt) and my account of how I used OpenAI Codex. He says he hasn’t verified the claims. The [verification results](reports.txt) below are from my own checks.
+
 ## Download a square
 
 | Type | Order | Entries | Largest prime | Magic sum | ZIP download |

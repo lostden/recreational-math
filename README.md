@@ -15,9 +15,9 @@ I collect problems where a drawing, a short argument or a finite search can sett
 
 *The Open Problems Project* cites two of my geometry preprints and their verification code. For [Problem 58](https://topp.openproblem.net/p58), I found an exact test for a family of strip colorings. The general three-color question remains open. For [Problem 60](https://topp.openproblem.net/p60), Yongjie Guan proved reachability. I improved the move bound for nearby targets from $3dn$ to $dn+d$.
 
-[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **167 new bounds**. These include 58 Ramsey bounds, 55 for the Heilbronn triangle problem, 42 for sign matrices, six for binary codes, three for covering designs and three for line arrangements.
+[Leaps in Bounds](https://leapsinbounds.org/contributors/lostden/) credits me with **168 new bounds**. These include 59 Ramsey bounds, 55 for the Heilbronn triangle problem, 42 for sign matrices, six for binary codes, three for covering designs and three for line arrangements.
 
-The same page lists **76 more bounds** separately. Those are 74 [map-folding estimates](tilings/map-folding/) and two of the [60 Ramsey bounds](numbers/ramsey/). Of the 243 certificates, 207 were verified by the project and 36 are attested. The site also cites [two notes](designs/covering-14-6-3/) for four [covering-design lower bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/1006).
+The same page lists **75 more bounds** separately. Those are 74 [map-folding estimates](tilings/map-folding/) and one of the [60 Ramsey bounds](numbers/ramsey/), for R(10,13). Of the 243 certificates, 207 were verified by the project and 36 are attested. The site also cites [two notes](designs/covering-14-6-3/) for four [covering-design lower bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/1006).
 
 If three or more lines cross at the same point, how little can you write down and still reconstruct which lines met? [This example with four lines](geometry/affine-line-sweeps/Manas-Agarwal-Affine-line-sweeps.pdf) illustrates the proof behind [three accepted upper bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/989).
 
@@ -37,10 +37,11 @@ George Sicherman credits my [two minimum pentomino rectangles and 56 impossibili
 
 In his [December 2026 update to *The Prime Queen Attacking Problem*](https://www.cadaeic.net/primeq.htm#:~:text=2026%20December%20Update), Mike Keith published four of my diagrams. On the 11 × 11 board the queen attacks **29** primes. On the 12 × 12 board it attacks **32**. Both scores reach the upper bound. [See all four boards and check the moves](boards/prime-queen/).
 
-These 44 pages credit or mention the work. I count each page once, even when it lists several results. The total includes a diary entry and a news announcement.
+These 45 pages credit or mention the work. I count each page once, even when it lists several results. The total includes a diary entry and a news announcement.
 
 | Editor | Pages |
 | --- | --- |
+| Carlos Rivera · Prime Puzzles | [Puzzle 1294 · Prime magic squares](https://www.primepuzzles.net/puzzles/puzz_1294.htm). Rivera posted my construction, note and checker. He says he hasn’t verified my claims. |
 | The Open Problems Project | [58 · Monochromatic triangles](https://topp.openproblem.net/p58) · [60 · Vertex-centroid moves](https://topp.openproblem.net/p60) |
 | Patrick De Geest · World of Numbers | [70](https://www.worldofnumbers.com/won70.htm) · [96](https://www.worldofnumbers.com/won96.htm) · [218](https://www.worldofnumbers.com/won218.htm) · [223](https://www.worldofnumbers.com/won223.htm) · [229](https://www.worldofnumbers.com/won229.htm) |
 | George Jelliss · Jeepyjay Diary | [Knight paths and a dissection, mentioned in “Second AI Email”](https://jeepyjay.blogspot.com/2026/12/second-ai-email.html) |

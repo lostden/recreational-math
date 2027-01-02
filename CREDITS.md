@@ -27,11 +27,15 @@ The project, edited by Erik D. Demaine, Joseph S. B. Mitchell and Joseph O’Rou
 
 Erik Demaine reports running both pairs of verification scripts and using GPT-6.3 Astra for a separate audit in the [review of 58](https://github.com/edemaine/topp/pull/110#pullrequestreview-6578710011) and the [review of 60](https://github.com/edemaine/topp/pull/111#pullrequestreview-6580864978). These are editorial checks for the project. Both papers remain preprints.
 
+### Carlos Rivera · The Prime Puzzles and Problems Connection
+
+On [Puzzle 1294](https://www.primepuzzles.net/puzzles/puzz_1294.htm), Carlos Rivera posted my submission for five prime magic squares, credited Manas Agarwal and included my OpenAI Codex disclosure. He links to the [note](https://www.primepuzzles.net/puzzles/Pu%201294%20MA.pdf), [checker](https://www.primepuzzles.net/puzzles/Pu1294%20MA.txt) and [square files](numbers/prime-magic-squares/). Rivera says he hasn’t verified the claims.
+
 ### Leaps in Bounds · Ramsey numbers, map folding and covering designs
 
-The [contributor record](https://leapsinbounds.org/contributors/lostden/) distinguishes 167 new bounds from 76 entries for constants with no bound in the registry’s literature. Each entry links to its certificate. Manas Agarwal submitted the results with OpenAI Codex as AI co-contributor.
+The [contributor record](https://leapsinbounds.org/contributors/lostden/) distinguishes 168 new bounds from 75 entries for constants with no bound in the registry’s literature. Each entry links to its certificate. Manas Agarwal submitted the results with OpenAI Codex as AI co-contributor.
 
-- [60 Ramsey upper bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/995) build on calderaprime’s four-vertex calculation. The main count includes 53 three-color and five two-color entries. [R(10,13)](https://leapsinbounds.org/constants/ramsey-10-13/) and [R(10,15)](https://leapsinbounds.org/constants/ramsey-10-15/) are listed separately. These improve the registry’s certified values. Some literature inputs give stronger estimates.
+- [60 Ramsey upper bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/995) build on calderaprime’s four-vertex calculation. The main count includes 53 three-color and six two-color entries, including [R(10,15)](https://leapsinbounds.org/constants/ramsey-10-15/). The site lists [R(10,13)](https://leapsinbounds.org/constants/ramsey-10-13/) separately. These improved the registry’s certified values at submission. Some literature inputs give stronger estimates.
 - [38 verified lower bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/996) use the known 3 × 6 count and Tessera868’s boundary-band inequalities. The [36 upper bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/981) are attested. All 74 fall in the separate section.
 - The site [cites two notes for four bounds](https://github.com/daniel-munro/leaps-in-bounds/pull/1006). They give [C(14,6,3) ≥ 25](https://leapsinbounds.org/constants/covering-design-14-6-3/), [C(16,6,3) ≥ 37](https://leapsinbounds.org/constants/covering-design-16-6-3/), [C(15,7,4) ≥ 54](https://leapsinbounds.org/constants/covering-design-15-7-4/) and [C(16,8,5) ≥ 108](https://leapsinbounds.org/constants/covering-design-16-8-5/). The previously known construction with 25 blocks makes the first value exact. The four are source citations, separate from the certificate totals.
 
